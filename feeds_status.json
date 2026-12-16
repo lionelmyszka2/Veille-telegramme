@@ -3,11 +3,11 @@
     "url": "https://actu.fr/bretagne/rss.xml",
     "name": "actu.fr – Bretagne",
     "ok": true,
-    "items_count": 3,
+    "items_count": 4,
     "raw_count": 20,
-    "duration_s": 0.29,
+    "duration_s": 0.17,
     "error": null,
-    "fetched_at": "2026-12-15T04:22:02.722246+00:00"
+    "fetched_at": "2026-12-16T01:49:41.590284+00:00"
   },
   "https://www.ici.fr/rss/breizh-izel/a-la-une.xml": {
     "url": "https://www.ici.fr/rss/breizh-izel/a-la-une.xml",
@@ -15,9 +15,19 @@
     "ok": true,
     "items_count": 40,
     "raw_count": 40,
-    "duration_s": 0.32,
+    "duration_s": 0.22,
     "error": null,
-    "fetched_at": "2026-12-15T04:22:02.722727+00:00"
+    "fetched_at": "2026-12-16T01:49:41.590971+00:00"
+  },
+  "https://www.ici.fr/rss/armorique/a-la-une.xml": {
+    "url": "https://www.ici.fr/rss/armorique/a-la-une.xml",
+    "name": "ICI Armorique",
+    "ok": true,
+    "items_count": 1,
+    "raw_count": 40,
+    "duration_s": 0.18,
+    "error": null,
+    "fetched_at": "2026-12-16T01:49:41.759935+00:00"
   },
   "https://www.ouest-france.fr/rss/une": {
     "url": "https://www.ouest-france.fr/rss/une",
@@ -25,19 +35,9 @@
     "ok": true,
     "items_count": 0,
     "raw_count": 10,
-    "duration_s": 0.35,
+    "duration_s": 0.39,
     "error": null,
-    "fetched_at": "2026-12-15T04:22:02.722057+00:00"
-  },
-  "https://www.ici.fr/rss/armorique/a-la-une.xml": {
-    "url": "https://www.ici.fr/rss/armorique/a-la-une.xml",
-    "name": "ICI Armorique",
-    "ok": true,
-    "items_count": 0,
-    "raw_count": 40,
-    "duration_s": 0.2,
-    "error": null,
-    "fetched_at": "2026-12-15T04:22:03.009243+00:00"
+    "fetched_at": "2026-12-16T01:49:41.589565+00:00"
   },
   "https://www.ouest-france.fr/rss-en-continu.xml": {
     "url": "https://www.ouest-france.fr/rss-en-continu.xml",
@@ -45,29 +45,19 @@
     "ok": true,
     "items_count": 0,
     "raw_count": 10,
-    "duration_s": 0.6,
+    "duration_s": 0.52,
     "error": null,
-    "fetched_at": "2026-12-15T04:22:02.721860+00:00"
+    "fetched_at": "2026-12-16T01:49:41.589092+00:00"
   },
   "https://france3-regions.francetvinfo.fr/bretagne/rss": {
     "url": "https://france3-regions.francetvinfo.fr/bretagne/rss",
     "name": "France 3 Bretagne",
     "ok": true,
-    "items_count": 6,
+    "items_count": 8,
     "raw_count": 30,
-    "duration_s": 0.74,
+    "duration_s": 0.71,
     "error": null,
-    "fetched_at": "2026-12-15T04:22:03.044324+00:00"
-  },
-  "https://www.armen.bzh/feed/": {
-    "url": "https://www.armen.bzh/feed/",
-    "name": "ArMen",
-    "ok": true,
-    "items_count": 10,
-    "raw_count": 10,
-    "duration_s": 1.52,
-    "error": null,
-    "fetched_at": "2026-12-15T04:22:03.786248+00:00"
+    "fetched_at": "2026-12-16T01:49:41.812958+00:00"
   },
   "https://bcd.bzh/feed/": {
     "url": "https://bcd.bzh/feed/",
@@ -75,9 +65,19 @@
     "ok": true,
     "items_count": 10,
     "raw_count": 10,
-    "duration_s": 2.02,
+    "duration_s": 1.47,
     "error": null,
-    "fetched_at": "2026-12-15T04:22:03.320404+00:00"
+    "fetched_at": "2026-12-16T01:49:42.110168+00:00"
+  },
+  "https://www.armen.bzh/feed/": {
+    "url": "https://www.armen.bzh/feed/",
+    "name": "ArMen",
+    "ok": true,
+    "items_count": 10,
+    "raw_count": 10,
+    "duration_s": 1.57,
+    "error": null,
+    "fetched_at": "2026-12-16T01:49:42.522412+00:00"
   },
   "https://www.nhu.bzh/feed/": {
     "url": "https://www.nhu.bzh/feed/",
@@ -85,9 +85,9 @@
     "ok": true,
     "items_count": 10,
     "raw_count": 10,
-    "duration_s": 0.56,
+    "duration_s": 0.76,
     "error": null,
-    "fetched_at": "2026-12-15T04:22:05.342561+00:00"
+    "fetched_at": "2026-12-16T01:49:44.094564+00:00"
   },
   "https://www.letelegramme.fr/finistere/carhaix-29270/rss.xml": {
     "url": "https://www.letelegramme.fr/finistere/carhaix-29270/rss.xml",
@@ -95,19 +95,9 @@
     "ok": false,
     "items_count": 0,
     "raw_count": 0,
-    "duration_s": 3.2,
+    "duration_s": 3.29,
     "error": "HTTP Error 403: Forbidden",
-    "fetched_at": "2026-12-15T04:22:02.721433+00:00"
-  },
-  "https://www.letelegramme.fr/finistere/brest-29200/rss.xml": {
-    "url": "https://www.letelegramme.fr/finistere/brest-29200/rss.xml",
-    "name": "Le Télégramme – Brest",
-    "ok": false,
-    "items_count": 0,
-    "raw_count": 0,
-    "duration_s": 3.2,
-    "error": "HTTP Error 403: Forbidden",
-    "fetched_at": "2026-12-15T04:22:02.721242+00:00"
+    "fetched_at": "2026-12-16T01:49:41.588438+00:00"
   },
   "https://www.letelegramme.fr/finistere/rss.xml": {
     "url": "https://www.letelegramme.fr/finistere/rss.xml",
@@ -115,9 +105,19 @@
     "ok": false,
     "items_count": 0,
     "raw_count": 0,
-    "duration_s": 3.2,
+    "duration_s": 3.3,
     "error": "HTTP Error 403: Forbidden",
-    "fetched_at": "2026-12-15T04:22:02.720493+00:00"
+    "fetched_at": "2026-12-16T01:49:41.587202+00:00"
+  },
+  "https://www.letelegramme.fr/finistere/brest-29200/rss.xml": {
+    "url": "https://www.letelegramme.fr/finistere/brest-29200/rss.xml",
+    "name": "Le Télégramme – Brest",
+    "ok": false,
+    "items_count": 0,
+    "raw_count": 0,
+    "duration_s": 3.3,
+    "error": "HTTP Error 403: Forbidden",
+    "fetched_at": "2026-12-16T01:49:41.588179+00:00"
   },
   "https://www.letelegramme.fr/rss.xml": {
     "url": "https://www.letelegramme.fr/rss.xml",
@@ -125,9 +125,9 @@
     "ok": false,
     "items_count": 0,
     "raw_count": 0,
-    "duration_s": 3.21,
+    "duration_s": 3.31,
     "error": "HTTP Error 403: Forbidden",
-    "fetched_at": "2026-12-15T04:22:02.721635+00:00"
+    "fetched_at": "2026-12-16T01:49:41.588813+00:00"
   },
   "https://expansive.info/spip.php?page=backend": {
     "url": "https://expansive.info/spip.php?page=backend",
@@ -135,9 +135,9 @@
     "ok": true,
     "items_count": 10,
     "raw_count": 10,
-    "duration_s": 0.63,
+    "duration_s": 0.75,
     "error": null,
-    "fetched_at": "2026-12-15T04:22:05.930029+00:00"
+    "fetched_at": "2026-12-16T01:49:44.897044+00:00"
   },
   "https://www.bretagne-actuelle.com/feed/": {
     "url": "https://www.bretagne-actuelle.com/feed/",
@@ -145,29 +145,9 @@
     "ok": true,
     "items_count": 10,
     "raw_count": 10,
-    "duration_s": 0.75,
+    "duration_s": 0.92,
     "error": null,
-    "fetched_at": "2026-12-15T04:22:05.901327+00:00"
-  },
-  "https://www.eco-bretons.info/feed/": {
-    "url": "https://www.eco-bretons.info/feed/",
-    "name": "Eco-Bretons",
-    "ok": true,
-    "items_count": 10,
-    "raw_count": 10,
-    "duration_s": 1.02,
-    "error": null,
-    "fetched_at": "2026-12-15T04:22:05.919028+00:00"
-  },
-  "https://splann.org/feed/": {
-    "url": "https://splann.org/feed/",
-    "name": "Splann !",
-    "ok": true,
-    "items_count": 20,
-    "raw_count": 20,
-    "duration_s": 1.18,
-    "error": null,
-    "fetched_at": "2026-12-15T04:22:05.922036+00:00"
+    "fetched_at": "2026-12-16T01:49:44.858938+00:00"
   },
   "https://www.unidivers.fr/feed/": {
     "url": "https://www.unidivers.fr/feed/",
@@ -175,9 +155,9 @@
     "ok": true,
     "items_count": 200,
     "raw_count": 1999,
-    "duration_s": 4.05,
+    "duration_s": 4.3,
     "error": null,
-    "fetched_at": "2026-12-15T04:22:03.071588+00:00"
+    "fetched_at": "2026-12-16T01:49:41.941198+00:00"
   },
   "https://www.bourrasque-info.org/spip.php?page=backend": {
     "url": "https://www.bourrasque-info.org/spip.php?page=backend",
@@ -185,19 +165,9 @@
     "ok": true,
     "items_count": 10,
     "raw_count": 10,
-    "duration_s": 0.72,
+    "duration_s": 0.68,
     "error": null,
-    "fetched_at": "2026-12-15T04:22:06.563959+00:00"
-  },
-  "https://www.filmcourt.fr/spip.php?page=backend": {
-    "url": "https://www.filmcourt.fr/spip.php?page=backend",
-    "name": "Festival du film court de Brest",
-    "ok": true,
-    "items_count": 10,
-    "raw_count": 10,
-    "duration_s": 0.55,
-    "error": null,
-    "fetched_at": "2026-12-15T04:22:06.940023+00:00"
+    "fetched_at": "2026-12-16T01:49:45.650738+00:00"
   },
   "https://lepeuplebreton.bzh/feed/": {
     "url": "https://lepeuplebreton.bzh/feed/",
@@ -205,9 +175,39 @@
     "ok": true,
     "items_count": 10,
     "raw_count": 10,
-    "duration_s": 1.92,
+    "duration_s": 1.84,
     "error": null,
-    "fetched_at": "2026-12-15T04:22:05.924765+00:00"
+    "fetched_at": "2026-12-16T01:49:44.886140+00:00"
+  },
+  "https://www.filmcourt.fr/spip.php?page=backend": {
+    "url": "https://www.filmcourt.fr/spip.php?page=backend",
+    "name": "Festival du film court de Brest",
+    "ok": true,
+    "items_count": 10,
+    "raw_count": 10,
+    "duration_s": 0.59,
+    "error": null,
+    "fetched_at": "2026-12-16T01:49:46.246697+00:00"
+  },
+  "https://www.eco-bretons.info/feed/": {
+    "url": "https://www.eco-bretons.info/feed/",
+    "name": "Eco-Bretons",
+    "ok": true,
+    "items_count": 10,
+    "raw_count": 10,
+    "duration_s": 1.96,
+    "error": null,
+    "fetched_at": "2026-12-16T01:49:44.881543+00:00"
+  },
+  "https://splann.org/feed/": {
+    "url": "https://splann.org/feed/",
+    "name": "Splann !",
+    "ok": true,
+    "items_count": 20,
+    "raw_count": 20,
+    "duration_s": 1.99,
+    "error": null,
+    "fetched_at": "2026-12-16T01:49:44.885050+00:00"
   },
   "https://abp.bzh/rss.php": {
     "url": "https://abp.bzh/rss.php",
@@ -215,9 +215,9 @@
     "ok": false,
     "items_count": 0,
     "raw_count": 0,
-    "duration_s": 4.59,
+    "duration_s": 3.72,
     "error": "HTTP Error 404: Not Found",
-    "fetched_at": "2026-12-15T04:22:05.307277+00:00"
+    "fetched_at": "2026-12-16T01:49:43.582691+00:00"
   },
   "https://www.festival-cornouaille.bzh/feed/": {
     "url": "https://www.festival-cornouaille.bzh/feed/",
@@ -225,9 +225,9 @@
     "ok": false,
     "items_count": 0,
     "raw_count": 0,
-    "duration_s": 8.92,
+    "duration_s": 8.95,
     "error": "aucun article",
-    "fetched_at": "2026-12-15T04:22:06.658031+00:00"
+    "fetched_at": "2026-12-16T01:49:45.778609+00:00"
   },
   "https://www.unidivers.fr/events/feed/": {
     "url": "https://www.unidivers.fr/events/feed/",
@@ -235,8 +235,8 @@
     "ok": true,
     "items_count": 200,
     "raw_count": 1995,
-    "duration_s": 32.37,
+    "duration_s": 26.81,
     "error": null,
-    "fetched_at": "2026-12-15T04:22:03.210782+00:00"
+    "fetched_at": "2026-12-16T01:49:41.975311+00:00"
   }
 }
