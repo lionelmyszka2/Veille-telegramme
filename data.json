@@ -1,18 +1,963 @@
 [
   {
-    "id": "89b80f0ba433df85",
-    "title": "Tempête Éric : trois blessés, des dégâts \"significatifs\" sur les rails, 550.000 foyers privés d'électricité",
-    "link": "https://www.ici.fr/infos/meteo/direct-tempete-eric-la-gironde-et-les-landes-en-vigilance-rouge-des-rafales-de-vent-a-plus-de-140-km-h-suivez-la-situation-8812219?at_medium=lien_RSS&at_locale=20",
-    "summary": "La tempête Éric, avec ses vents violents et ses averses de pluie et de neige abondantes, ont traversé la France ce vendredi. La Gironde et les Landes sont en vigilance rouge ce soir, 25 départements sont eux en vigilance orange. Retrouvez les informations clés de cette journée avec ICI.",
-    "date": "2027-01-01T17:22:28+00:00",
+    "id": "2af7e83eef59699f",
+    "title": "« La Bretagne c’est une façon de vivre unique » : depuis Séoul, Jewoo Lee raconte sa passion sur Instagram",
+    "link": "https://actu.fr/bretagne/brest_29019/la-bretagne-cest-une-facon-de-vivre-unique-depuis-seoul-jewoo-lee-raconte-sa-passion-sur-instagram_65238533.html",
+    "summary": "Il a découvert la Bretagne grâce à sa femme originaire de Quimper, Jewoo Lee partage désormais cette passion pour la région sur son compte Instagram aux 18 000 followers.",
+    "date": "2027-01-02T10:40:01+00:00",
+    "source": "actu.fr – Bretagne",
+    "category": "presse-locale"
+  },
+  {
+    "id": "74b56fdd568df266",
+    "title": "De Quimper au bagne de Cayenne, le destin miséreux de Marie-Corentine Cariou fera l’objet d’un film",
+    "link": "https://actu.fr/bretagne/quimper_29232/de-quimper-au-bagne-de-cayenne-le-destin-misereux-de-marie-corentine-cariou-fera-lobjet-dun-film_65238350.html",
+    "summary": "Jean-François Tifiou, auteur du roman De Quimper à Cayenne, le singulier destin d’une Bretonne, annonce un accord signé avec une société de production pour l’adaptation du livre.",
+    "date": "2027-01-02T10:20:02+00:00",
+    "source": "actu.fr – Bretagne",
+    "category": "presse-locale"
+  },
+  {
+    "id": "11868ec223f3a5c3",
+    "title": "De grands événements dans le Finistère en 2027 : prenez note !",
+    "link": "https://actu.fr/loisirs-culture/de-grands-evenements-dans-le-finistere-en-2027-prenez-note_65238101.html",
+    "summary": "La liste n’est sûrement pas exhaustive, voici plusieurs grands événements qui devraient marquer l’année 2027 dans le Finistère. Sans surprise, de nombreuses fêtes sont au programme",
+    "date": "2027-01-02T09:20:02+00:00",
+    "source": "actu.fr – Bretagne",
+    "category": "presse-locale"
+  },
+  {
+    "id": "43c627ee3cde3593",
+    "title": "Florence se souvient des bars et des boîtes de nuit à Brest dans les années 90",
+    "link": "https://actu.fr/bretagne/brest_29019/florence-se-souvient-des-bars-et-des-boites-de-nuit-a-brest-dans-les-annees-90_65238903.html",
+    "summary": "Florence connait le quartier Saint-Louis depuis plus de 30 ans. Elle replonge dans ses souvenirs et raconte la vie nocturne qu'elle vivait, comme beaucoup de Brestois à l'époque.",
+    "date": "2027-01-02T09:10:01+00:00",
+    "source": "actu.fr – Bretagne",
+    "category": "presse-locale"
+  },
+  {
+    "id": "466c464677f84dbd",
+    "title": "\"Ça nous a ramenés à la réalité\" : à Rennes, le premier bébé de 2027 naît vingt minutes après minuit",
+    "link": "https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/rennes/ca-nous-a-ramenes-a-la-realite-a-rennes-le-premier-bebe-de-2027-nait-vingt-minutes-apres-minuit-3474278.html",
+    "summary": "La nouvelle année venait à peine de commencer lorsque Léonie a vu le jour à la clinique de la Sagesse, à Rennes (Ille-et-Vilaine). Née à 0 h 20, elle est devenue, à vingt minutes près, le premier bébé rennais de 2027.",
+    "date": "2027-01-02T08:59:20+00:00",
+    "source": "France 3 Bretagne",
+    "category": "radio-tv"
+  },
+  {
+    "id": "a1c3c08c14391250",
+    "title": "Bretagne. Dans la galette des rois, une fève à garder ou un lingotin à gagner ?",
+    "link": "https://unidivers.fr/bretagne-feves-galettes-rois-lannion-finistere/",
+    "summary": "À Lannion, trois fèves donnent droit à des lingotins d’or dès le 2 janvier. Dans le Finistère, 1 500 fèves à collectionner arrivent le 6 janvier, et le concours se joue en boutique, sans achat.",
+    "date": "2027-01-02T08:47:43+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "81de3c57c1a86342",
+    "title": "Rennes. Avec Sonnailles, les derniers du cortège passent devant",
+    "link": "https://unidivers.fr/rennes-blosne-sonnailles-fanfare-johanna-rocard-lucas-elziere/",
+    "summary": "À Rennes, Johanna Rocard et Lucas Elzière préparent Sonnailles. Une fanfare, trois cuisines à roulettes et une barricade ont rendez-vous au Blosne le 12 juin.",
+    "date": "2027-01-02T08:47:43+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "460c0ffb1e824c71",
+    "title": "Rennes. À la gare, 35 € par mois séparent désormais les deux parkings",
+    "link": "https://unidivers.fr/rennes-stationnement-gare-sud-de-gaulle-abonnements/",
+    "summary": "À Gare-Sud, le mensuel non-résident augmente de 45 % et le semestre de 53,7 %. Que gagne-t-on à changer de parking ou à payer six mois d’avance ?",
+    "date": "2027-01-02T08:47:42+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "3f3b54955d3cbce1",
+    "title": "Penmarch. Quelles boîtes de thon de La Compagnie Bretonne sont rappelées pour excès de PFOS ?",
+    "link": "https://unidivers.fr/penmarch-rappel-thon-germon-compagnie-bretonne-pfos/",
+    "summary": "Cinq références de thon germon vendues dans toute la France sont concernées. Les codes et les dates à vérifier, les modalités de remboursement et le détail du contrôle sur le poisson.",
+    "date": "2027-01-02T08:47:42+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "f6954a9f7b6012ae",
+    "title": "Houat. Ce que les pêcheurs ont appris à Paul Jorion sur les prix et le métier",
+    "link": "https://unidivers.fr/houat-paul-jorion-pecheurs-prix-savoirs/",
+    "summary": "En 1973 et 1974, Paul Jorion apprend à pêcher à Houat et recueille les comptes de douze bateaux. De la vente du poisson à l’apprentissage du mousse, retour sur une enquête insulaire.",
+    "date": "2027-01-02T08:47:41+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "3b86bc47bcc46ff3",
+    "title": "Le Cap. Chez Connecting Dots, les griffes de Nairobi et de Lagos ont rendez-vous au café",
+    "link": "https://unidivers.fr/le-cap-connecting-dots-mode-nairobi-lagos/",
+    "summary": "Au Just Shift Café du Cap, Connecting Dots réunit quinze griffes jusqu’au 10 janvier. Deux histoires de mode, de PE$OS à Nairobi aux albums de famille de Meji Meji à Lagos.",
+    "date": "2027-01-02T08:47:41+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "059a05628137b1fa",
+    "title": "Pleubian. Dans Made in France, un détenu devient syndicaliste pour garder son emploi",
+    "link": "https://unidivers.fr/pleubian-made-in-france-sillon/",
+    "summary": "Le 12 janvier au Sillon, Émile ira à l’usine le jour et en prison la nuit. Encore faut-il que l’usine reste ouverte. Une comédie de Samuel Valensi et Paul-Éloi Forget.",
+    "date": "2027-01-02T08:47:40+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "5bbc60b1a43745ea",
+    "title": "Cinéma français. À quels films profite le retour du public en salle ?",
+    "link": "https://unidivers.fr/cinema-france-entrees-films-public-salles/",
+    "summary": "Sur 30 millions d’entrées supplémentaires en France en 2026, environ 17 millions vont aux films français. De Marsupilami à La Gradiva, le succès se lit aussi à la séance.",
+    "date": "2027-01-02T08:47:40+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "e452559405b9715e",
+    "title": "Saint-Jacques-de-la-Lande. Ah! Kosmos et Melaine Dalibert, la vie d’une note après le piano",
+    "link": "https://unidivers.fr/saint-jacques-de-la-lande-ah-kosmos-melaine-dalibert/",
+    "summary": "Le 21 janvier à L’Aire Libre, Ah! Kosmos et Melaine Dalibert feront dialoguer piano et électronique. De la pédale forte aux voix d’Istanbul, deux façons de prolonger un son.",
+    "date": "2027-01-02T08:47:39+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "b68e1ce43870b47f",
+    "title": "Town Hall. Un coup de tampon suffit-il à faire exister un habitant ?",
+    "link": "https://unidivers.fr/town-hall-jeu-video-3cats-studio/",
+    "summary": "Au dernier guichet de Graywater, le joueur certifie une date ou accorde un titre de propriété. Une fois dehors, il retrouve dans la rue les effets de ses décisions.",
+    "date": "2027-01-02T08:47:38+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "9c9e15fa1a0b7a1a",
+    "title": "Rennes. À La Paillette, Oiseau [guide de survie] ou l’art de passer inaperçu",
+    "link": "https://unidivers.fr/rennes-oiseau-guide-de-survie-la-paillette/",
+    "summary": "Le 21 janvier à Rennes, Élise Vigier met en scène la pièce de Marie-Christine Lê-Huu. Un enfant disparaît. Que savent de lui tous ceux qui en parlaient tant ?",
+    "date": "2027-01-02T08:47:38+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "359db353320c77e7",
+    "title": "Susinum, trois mille lys pour retrouver les gestes des parfumeurs antiques",
+    "link": "https://unidivers.fr/susinum-lys-parfumeurs-antiques/",
+    "summary": "À Prague, l’équipe de Sean Coughlin a mis à l’épreuve une recette de Dioscoride. À Versailles, on peut sentir le résultat et découvrir ce qu’un texte laisse au nez du parfumeur.",
+    "date": "2027-01-02T08:47:37+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "4338ffc4de7786fd",
+    "title": "Utrecht. Qui dessine le vêtement quand Tess van Zalinge laisse le public coudre les boutons ?",
+    "link": "https://unidivers.fr/utrecht-tess-van-zalinge-keurslijf-boutons/",
+    "summary": "Au Centraal Museum d’Utrecht, des inconnus cousent des boutons blancs sur du coton écru. Tess van Zalinge travaillera à partir d’une étoffe dont le dessin lui échappe en partie.",
+    "date": "2027-01-02T08:47:37+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "118ab015c89ba566",
+    "title": "Brest. L’Invention de la mer, comment faire parler un poulpe à la radio ?",
+    "link": "https://unidivers.fr/brest-invention-de-la-mer-laure-limongi-longueur-ondes/",
+    "summary": "Le 30 janvier au Quartz, Violeta et Octavio embarquent le public de Longueur d’ondes dans la fiction sonore adaptée du roman de Laure Limongi. Gratuit sur réservation.",
+    "date": "2027-01-02T08:47:37+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "54748505033a9cb0",
+    "title": "L’IA a-t-elle vraiment débusqué 250 000 fraudes scientifiques ?",
+    "link": "https://unidivers.fr/ia-fraudes-scientifiques-cancerologie/",
+    "summary": "En cancérologie, un algorithme a signalé 261 245 articles. Comment une ressemblance entre résumés est-elle devenue, sur les réseaux sociaux, une accusation de fraude en série ?",
+    "date": "2027-01-02T08:47:36+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "c1088786628cc8a6",
+    "title": "Japon. Les trois encres de Sanseido disent « bleu », même la verte",
+    "link": "https://unidivers.fr/japon-sanseido-encres-ao-dictionnaire/",
+    "summary": "Du ciel à la robe noire d’un cheval en passant par une pomme verte, Sanseido a mis en flacons trois sens du mot japonais ao. Une leçon de traduction à la plume.",
+    "date": "2027-01-02T08:47:35+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "1a1c20c6e7c29103",
+    "title": "Carl v. Linné, le jeu où un escargot bien placé vaut un livre",
+    "link": "https://unidivers.fr/carl-v-linne-jeu-societe/",
+    "summary": "Dans Carl v. Linné, Michal Peichl donne aux naturalistes trois instruments et cinq manches pour transformer une collection de spécimens en livres. Quand faut-il laisser le bateau à quai ?",
+    "date": "2027-01-02T08:47:34+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "d6be8c69143efecf",
+    "title": "Le collier de Manon van Kouswijk change de dessin en passant du mur au cou",
+    "link": "https://unidivers.fr/manon-van-kouswijk-collier-fibonacci-barcelone/",
+    "summary": "À Barcelone, trois colliers de Manon van Kouswijk font passer les perles de verre du dessin mural à la parure. Fibonacci a son mot à dire, la clavicule aussi.",
+    "date": "2027-01-02T08:47:34+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "05b3eafcb60b79f1",
+    "title": "Asakura. AMA BOOKS, la librairie à l’étage du magasin de meubles",
+    "link": "https://unidivers.fr/asakura-ama-books-librairie-nagano-interior/",
+    "summary": "À Asakura, au Japon, AMA BOOKS a installé ses rayons chez Nagano Interior. Qui choisit les livres, qui paie le stock et pourquoi revenir plus souvent que pour un canapé ?",
+    "date": "2027-01-02T08:47:33+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "c465a0951ebd9568",
+    "title": "Bhoutan. Chez Druk Yathra, Tashi Tshomo passe du métier à tisser au blazer",
+    "link": "https://unidivers.fr/bhoutan-druk-yathra-tashi-tshomo-blazer/",
+    "summary": "Dans la vallée de Chumey, Tashi Tshomo expérimente les teintures végétales et travaille à un blazer. Que devient le dessin du tissu à la couture d’une manche ?",
+    "date": "2027-01-02T08:47:33+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "7b1df7e934d5a255",
+    "title": "Comment Marina Barcenilla imagine-t-elle l’odeur d’une comète ?",
+    "link": "https://unidivers.fr/marina-barcenilla-aromatom-odeur-comete/",
+    "summary": "De la chevelure de Tchouri à une armoire de parfumeuse, Marina Barcenilla explore avec AromAtom ce que le nez humain peut saisir de la chimie du ciel.",
+    "date": "2027-01-02T08:47:32+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "9d3f66e228cdf14e",
+    "title": "Nigeria. Dans Ifeoma, Myles Igwebuike lit le tissu akwete comme un plan d’architecte",
+    "link": "https://unidivers.fr/myles-igwebuike-ifeoma-tissage-akwete/",
+    "summary": "Du métier vertical des tisserandes du sud-est du Nigeria aux murs de Design Miami, qui dessine quoi dans l’étoffe ajourée de Myles Igwebuike ?",
+    "date": "2027-01-02T08:47:32+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "3d7fb2963344c033",
+    "title": "Tartu. Les soies de Tanel Veenre face à la boutique disparue de son arrière-grand-père",
+    "link": "https://unidivers.fr/tartu-tanel-veenre-soie-georg-weber/",
+    "summary": "À Tartu, le bijoutier estonien a présenté ses soieries à quelques pas de l’ancienne boutique de son arrière-grand-père. Les réclames des années 1930 racontent le quartier.",
+    "date": "2027-01-02T08:47:31+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "2e04326f4c0755c4",
+    "title": "Buenos Aires. Comment faire tenir un coucher de soleil dans 70 grammes de glace ?",
+    "link": "https://unidivers.fr/buenos-aires-la-bocheria-ruben-darre-glace/",
+    "summary": "À Colegiales, Rubén Darré sert la glace à la boule. De la pêche à la menthe, itinéraire d’un parfum né un soir, entre les beaux-arts et les concours de glacerie.",
+    "date": "2027-01-02T08:47:31+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "233f3567e7f2b1a9",
+    "title": "Athènes. Chez Six Rings, les fleurs sont à la cuisine et les vêtements au salon",
+    "link": "https://unidivers.fr/athenes-six-rings-mode-fondation-onassis/",
+    "summary": "Dans la maison athénienne de la Fondation Onassis, les archives de Raf Simons sont à vendre. Celles de Yiorgos Eleftheriades passent entre les mains d’Eleni Kavvada.",
+    "date": "2027-01-02T08:47:31+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "c79efdd31f598887",
+    "title": "Prague. Au café Slavia, le vert de l’absinthe passe du tableau au vase",
+    "link": "https://unidivers.fr/prague-cafe-slavia-vases-frantisek-jungvirt/",
+    "summary": "À Prague, František Jungvirt a décliné ses Garden Basic Mini dans le vert du Café Slavia. Une histoire de verre, de peinture et de bouquets à hauteur de conversation.",
+    "date": "2027-01-02T08:47:31+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "7db4604bc25ad0e9",
+    "title": "Opoczno. Comment donner à un lavabo la souplesse d’une dentelle ?",
+    "link": "https://unidivers.fr/opoczno-dentelle-vasques-ravon/",
+    "summary": "En Pologne, des artisanes d’Opoczno et le musée régional ont cosigné les motifs de trois vasques expérimentales de RAVON. Que devient le fil une fois le tissu disparu ?",
+    "date": "2027-01-02T08:47:31+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "eb8a2afa5b13d3df",
+    "title": "Niamey. À l’école d’Alphadi, 70 diplômées et le prix d’une première robe",
+    "link": "https://unidivers.fr/niamey-alphadi-ecole-mode-diplomees/",
+    "summary": "À Niamey, les 70 premières diplômées de l’école de mode d’Alphadi ont achevé trois ans de formation. Du choix du tissu au temps d’essayage, comment compter le travail d’une couturière ?",
+    "date": "2027-01-02T08:47:31+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "4a1bd704f4dc3ee5",
+    "title": "Copenhague. À KAI, jusqu’où va un simple billet de piscine ?",
+    "link": "https://unidivers.fr/copenhague-kai-piscine-kengo-kuma/",
+    "summary": "Sur Papirøen, la piscine de Kengo Kuma réserve une surprise aux familles. Le supplément pour la pataugeoire ouvre aussi le bain japonais à ciel ouvert.",
+    "date": "2027-01-02T08:47:31+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "d2806662145c5cac",
+    "title": "Paris. Druillet et Bilal, ce que la bande dessinée gagne et perd en passant au mur",
+    "link": "https://unidivers.fr/paris-druillet-bilal-dieux-hommes/",
+    "summary": "Au Fonds Enki Bilal, une toile à quatre mains et les planches géantes de Philippe Druillet invitent à regarder autrement les albums de nos bibliothèques.",
+    "date": "2027-01-02T08:47:31+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "b40a2f272129288b",
+    "title": "De Paris à Lisbonne, la robe en chambres à air de Marie Hazard et Constança Entrudo",
+    "link": "https://unidivers.fr/marie-hazard-constanca-entrudo-ad-hoc/",
+    "summary": "Du métier à tisser parisien aux pinces cousues à Lisbonne, la robe Tires Dress raconte comment Marie Hazard et Constança Entrudo inventent Ad Hoc à deux.",
+    "date": "2027-01-02T08:47:30+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "26b4fa8004a8c66b",
+    "title": "Paula Jacques, de Cosmopolitaine aux voix du Caire",
+    "link": "https://unidivers.fr/paula-jacques-cosmopolitaine-gilda-stambouli/",
+    "summary": "Morte le 29 décembre à 77 ans, Paula Jacques a fait entendre les écrivains du monde sur France Inter. Ses romans prêtent une oreille singulière aux exilés juifs d’Égypte.",
+    "date": "2027-01-02T08:47:29+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "81097ede6b9263f0",
+    "title": "Joël Martin, le physicien qui faisait lire Le Canard enchaîné à voix basse",
+    "link": "https://unidivers.fr/joel-martin-contrepeteries-canard-enchaine/",
+    "summary": "Mort à 85 ans, Joël Martin tenait depuis 1984 « Sur l’album de la Comtesse ». De la radio du dimanche aux trouvailles des lecteurs, la fabrique d’une contrepèterie.",
+    "date": "2027-01-02T08:47:29+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "937a64690d208003",
+    "title": "Tokyo. Chez Tsutaya, le titre du livre a disparu, il reste une phrase",
+    "link": "https://unidivers.fr/tokyo-omikuji-book-tide-daikanyama/",
+    "summary": "À Daikanyama, les livres d’occasion de TIDE se choisissent sur un indice. Qui, de l’auteur, de l’éditeur ou du libraire, nous souffle ces quelques mots ?",
+    "date": "2027-01-02T08:47:29+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "bee3527066766cea",
+    "title": "Blackjack, Les Maudits. Peut-on faire équipage en solo ?",
+    "link": "https://unidivers.fr/blackjack-les-maudits-jeu-de-role-solo-duo/",
+    "summary": "Entre un capitaine excentrique et des matelots frondeurs, les officiers de Blackjack ont fort à faire. Que prennent en charge les 110 cartes du jeu de rôle quand on embarque sans meneur ?",
+    "date": "2027-01-02T08:47:28+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "b15c852944039fa1",
+    "title": "Des électrodes en or qui se déplient au rythme des organes",
+    "link": "https://unidivers.fr/electrodes-or-plis-organohydrogel/",
+    "summary": "Sur une vessie qui se remplit, une électrode s’étire aussi. En Corée du Sud, des chercheurs ont plissé l’or pour que ce mouvement perturbe moins la mesure.",
+    "date": "2027-01-02T08:47:28+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "3aa61b7c228813fa",
+    "title": "Colombie. À Chorrera, combien de mains pour un seul cabas en fique ?",
+    "link": "https://unidivers.fr/colombie-chorrera-cabas-fique-arte-y-tejido/",
+    "summary": "À Chorrera, les artisanes d’Arte y Tejido ont reçu la médaille colombienne de la maîtrise artisanale. Que racontent les rayures brodées de leur grand cabas à 450 000 pesos ?",
+    "date": "2027-01-02T08:47:28+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "897cb3f2da5c10fc",
+    "title": "Italie. Pourquoi la soupière trônait-elle au milieu de la table ?",
+    "link": "https://unidivers.fr/laveno-soupieres-arts-table/",
+    "summary": "Sur les rives du lac Majeur, deux soupières de Laveno racontent les grandes manières, les petits secrets conjugaux et le travail de celles et ceux qui servaient la soupe.",
+    "date": "2027-01-02T08:47:28+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "927f34fb7c5fc3b8",
+    "title": "Rennes. Décarmob’Reizh, faut-il une camionnette pour fermer un gymnase ?",
+    "link": "https://unidivers.fr/rennes-decarmob-reizh/",
+    "summary": "La Direction des sports de Rennes teste trois véhicules électriques intermédiaires. De la fermeture des salles au transport de matériel, quelles tournées leur confier ?",
+    "date": "2027-01-02T08:47:28+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "5aaeaca8567d105b",
+    "title": "Le graffiti d’Eric Haze fait le tour du tabouret en carton de Riki Watanabe",
+    "link": "https://unidivers.fr/riki-stool-riki-watanabe-eric-haze-tabouret-carton/",
+    "summary": "Six faces, un œil qui disparaît au tournant. En habillant le Riki Stool de 1965, Eric Haze confie au pli une partie de son travail de graphiste.",
+    "date": "2027-01-02T08:47:27+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "5d4081387841a574",
+    "title": "Acier. À Salzgitter, le CO₂ de l’aciérie redevient un gaz de réduction",
+    "link": "https://unidivers.fr/acier-co2-gaz-reduction-bewiser/",
+    "summary": "En Allemagne, le projet BeWiSer transforme le CO₂ de la réduction du minerai de fer en gaz de synthèse. Pour mesurer le gain climatique, il faudra compter le gaz naturel économisé et l’électricité consommée.",
+    "date": "2027-01-02T08:47:26+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "304ccc51002bf9bd",
+    "title": "LUMIÈRE retrouve dans Tilly la voix de sa tante Diane",
+    "link": "https://unidivers.fr/lumiere-tilly/",
+    "summary": "À Saint-Antoine-de-Tilly, Étienne Côté dessinait avec sa tante Diane. Sur Tante Didi, sa voix à elle s’adresse au chien de la famille. Un avant-goût de Tilly, attendu le 12 février 2027.",
+    "date": "2027-01-02T08:47:25+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "8e45425d52ea8ca0",
+    "title": "Lannion. Aux PAM’poteuses, que devient la tasse une fois le café fini ?",
+    "link": "https://unidivers.fr/lannion-pampoteuses-cafe-ceramique-tasse-emaillage/",
+    "summary": "À Lannion, on photographie sa tasse avant de la confier aux PAM’poteuses. Du dernier coup de pinceau au retrait, voici ce que l’équipe fait du décor.",
+    "date": "2027-01-02T08:47:25+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "8f3962a4385eaefd",
+    "title": "Harriet Stubbs, de Beethoven à Satie, qui aura le dernier mot ?",
+    "link": "https://unidivers.fr/harriet-stubbs-the-cost-of-enlightenment-beethoven-satie/",
+    "summary": "Sur The Cost of Enlightenment, Harriet Stubbs glisse Satie et Jake Shears entre deux sonates de Beethoven. Un remix de Conversion vient troubler la fin du récital.",
+    "date": "2027-01-02T08:47:24+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "cc3b1bbaf212368d",
+    "title": "Tomoki Sanders, ce que le jazz doit aux amis",
+    "link": "https://unidivers.fr/tomoki-sanders-visage-the-third-eye/",
+    "summary": "Sur Visage: The Third Eye, Tomoki Sanders dédie un morceau à Rodney James-Spann. Une autre histoire de la transmission, de Kassa Overall à Pharoah Sanders.",
+    "date": "2027-01-02T08:47:24+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "67c99d6ae634bb34",
+    "title": "En Inde, des villages bâtissent des palais pour les oiseaux. Rencontre avec Nipun Prabhakar",
+    "link": "https://unidivers.fr/inde-gujarat-chabutras-oiseaux-nipun-prabhakar/",
+    "summary": "Au Gujarat, qui bâtit les chabutras et qui vient y déposer du grain chaque matin ? Le photographe et architecte Nipun Prabhakar raconte les maisons aux oiseaux du Kutch.",
+    "date": "2027-01-02T08:47:23+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "62114bf0b5798bda",
+    "title": "Inzinzac-Lochrist. La Manékine, des mains pour une héroïne sans mains",
+    "link": "https://unidivers.fr/inzinzac-lochrist-la-manekine-la-pendue/",
+    "summary": "Le 15 janvier au Théâtre du Blavet, Estelle Charlier et Martin Kaspar Orkestar jouent La Manékine. Du verger des Grimm aux marionnettes à gaine, comment agir quand on vous a pris les deux mains ?",
+    "date": "2027-01-02T08:47:23+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "7e4f668c6c401d4d",
+    "title": "Larmor-Plage. Mannaïg Valton fait danser les Playmobil sans petit doigt",
+    "link": "https://unidivers.fr/larmor-plage-mannaig-valton-playmobil-bretons/",
+    "summary": "Un rideau devient tablier, un jouet se fait portrait. À Larmor-Plage, Mannaïg Valton rêve de voir ses danseurs bretons sortir du cadre et entrer dans une boîte Playmobil.",
+    "date": "2027-01-02T08:47:22+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "bca008e30e2c6e64",
+    "title": "Le Roi des Biffins. Quand un tonneau vaut plus dans la carriole du voisin",
+    "link": "https://unidivers.fr/le-roi-des-biffins-oya/",
+    "summary": "Après un an d’essais, Oya recommande de jouer à deux contre deux au jeu de Carlo A. Rossi. Un tonneau suffit à comprendre pourquoi.",
+    "date": "2027-01-02T08:47:22+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "9c80b227ad3f1ca6",
+    "title": "Jean-Baptiste Durand habille une chaise comme une moto",
+    "link": "https://unidivers.fr/jean-baptiste-durand-spring-chair-couture/",
+    "summary": "Sur la Spring Chair 01 de Jean-Baptiste Durand, les ressorts évoquent la moto. La doudoune, elle, sert d’assise. Du mobilier aux lampes Canidogz, portrait d’un designer qui travaille en famille.",
+    "date": "2027-01-02T08:47:21+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "3ed7fe474ccdc594",
+    "title": "FantomApp a un an. Une photo à faire retirer, et après ?",
+    "link": "https://unidivers.fr/fantomapp-cnil-ados-effacement-photo/",
+    "summary": "Comment faire retirer une photo publiée par un tiers ? La CNIL a conçu FantomApp avec des collégiens. Au bout d’un an, elle compte 81 000 téléchargements. Reste à mesurer ce que les jeunes savent refaire seuls.",
+    "date": "2027-01-02T08:47:20+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "04af049ff177e86d",
+    "title": "Adeline Rosenstein. À quoi tient une carte sur une scène de théâtre ?",
+    "link": "https://unidivers.fr/adeline-rosenstein-poser-probleme-theatre-documentaire/",
+    "summary": "Dans Poser problème, Olivier Neveux se souvient des bras pliés à angle droit d’un interprète. Une entrée dans le théâtre documentaire d’Adeline Rosenstein.",
+    "date": "2027-01-02T08:47:20+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "23bb73fbdc2f2579",
+    "title": "Irlande. Chez FéRí, la robe de soie se mesure au mur du handball gaélique",
+    "link": "https://unidivers.fr/irlande-feri-faye-anna-rochford-handball-gaelique/",
+    "summary": "Un champ, un terrain de jeu en béton. Pour la collection A State of Play, l’Irlandaise Faye Anna Rochford a imaginé deux façons de danser en robe.",
+    "date": "2027-01-02T08:47:20+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "1ae3244b92a76847",
+    "title": "Guidel. Que reste-t-il de la boîte de pâté Hénaff sur une écharpe Le Minor ?",
+    "link": "https://unidivers.fr/guidel-le-minor-henaff-echarpe/",
+    "summary": "Pas de boîte en tricot. À Guidel, Le Minor a préféré jouer avec les rayures et la taille d’un minuscule emblème doré. Un exercice de dessin en laine mérinos.",
+    "date": "2027-01-02T08:47:19+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "2c38f0a00ee496fc",
+    "title": "Un capteur souple révèle les veines de la main à la lumière du jour",
+    "link": "https://unidivers.fr/capteur-souple-veines-main-lumiere-du-jour/",
+    "summary": "Près d’une fenêtre, une équipe japonaise a obtenu une image des veines de la main sans lampe dédiée. Le secret du capteur se découvre dans le noir.",
+    "date": "2027-01-02T08:47:19+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "5c5ad60999e2fd58",
+    "title": "Chili. Dans les trois coupes de Rodrigo Becerra, la rivière coule au revers du cuivre",
+    "link": "https://unidivers.fr/chili-rodrigo-becerra-cuivre-corne-clarillo/",
+    "summary": "À Pirque, l’orfèvre chilien a composé le lit du río Clarillo en mosaïque de corne. Il faut retourner les trois coupes pour voir comment il a figuré l’eau.",
+    "date": "2027-01-02T08:47:18+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "837c163ea551b251",
+    "title": "Bryce Lim. Sur le vase qui cède sous le doigt, le moule a laissé sa signature",
+    "link": "https://unidivers.fr/bryce-lim-squishy-vase-mousse-moulage-gres/",
+    "summary": "À Singapour, Bryce Lim conserve sur ses vases en mousse le fin bourrelet du moulage. Le détour par deux pièces de grès éclaire ce choix.",
+    "date": "2027-01-02T08:47:17+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "59719fcf094643ff",
+    "title": "Hoard’s LLC. Et si le minotaure du donjon montait un syndicat ?",
+    "link": "https://unidivers.fr/hoards-llc-minotaure-syndicat/",
+    "summary": "Chez Hoard’s, Barry fait pivoter les couloirs pour retrouver ses collègues. Cephalopod Ink fait de l’organigramme d’entreprise un casse-tête syndical.",
+    "date": "2027-01-02T08:47:17+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "27b21c3bf3b2530c",
+    "title": "Chiang Mai. Que fait un thé fermenté dans un parfum de mangue ?",
+    "link": "https://unidivers.fr/chiang-mai-scents-asia-miang-parfum/",
+    "summary": "Pour Scents Asia, Rémi Lantieri-Jullien a associé mangue et thé fermenté. En Thaïlande, les parfumeurs dessinent leur propre géographie des matières premières.",
+    "date": "2027-01-02T08:47:16+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "d236a8a2070b6503",
+    "title": "Santé étudiante. Où poser un banc, quand faire une pause ? Huit universités à l’essai",
+    "link": "https://unidivers.fr/campus-promoteur-sante-vie-etudiante/",
+    "summary": "De la Guyane à Strasbourg, huit universités participent à une expérience nationale de deux ans. Les emplois du temps, les lieux où l’on se retrouve et les besoins des étudiants aidants y prennent une place inhabituelle.",
+    "date": "2027-01-02T08:47:16+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "1472ff549732ae48",
+    "title": "Rennes. À la Pommeraie et à Sud-Gare, qui doit entretenir les bouts de rue privés ?",
+    "link": "https://unidivers.fr/rennes-voies-privees-pommeraie-sud-gare/",
+    "summary": "Du 6 au 20 janvier 2027, Rennes Métropole ouvre une enquête sur le transfert de terrains privés déjà ouverts à la circulation. Comment savoir quelle portion de rue est concernée et qui doit payer son entretien ?",
+    "date": "2027-01-02T08:47:15+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "c6e1d9cdc6aa2cdb",
+    "title": "Landivisiau. Avec Happy Apocalypse, un varan de Komodo entre dans la famille",
+    "link": "https://unidivers.fr/landivisiau-happy-apocalypse/",
+    "summary": "Le 15 janvier au Vallon, Perle, enfant mi-humaine, mi-varan, bouscule sa famille dans un conte électro-pop où les musiciens jouent sur les murs.",
+    "date": "2027-01-02T08:47:15+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "d8bc84fb607926e7",
+    "title": "Mexique. À Hueyapan, combien de gestes un atlas peut-il mettre dans un point de croix ?",
+    "link": "https://unidivers.fr/mexique-atlas-textile-hueyapan-broderie/",
+    "summary": "L’Atlas del Arte Textil de México donne la parole aux personnes qui tissent et brodent. À Hueyapan, le point de croix figure parmi onze techniques recensées.",
+    "date": "2027-01-02T08:47:14+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "700b42d3da1b4a6b",
+    "title": "Italie. Dans les Marches, les clochers des villages servent de couvercles",
+    "link": "https://unidivers.fr/italie-marches-unociascuno-boites-ceramique-clochers/",
+    "summary": "Trois communes du Piceno ont prêté leur silhouette à des boîtes en céramique blanche. Pour les dessiner, l’équipe d’Unociascuno a joué avec l’esprit de clocher.",
+    "date": "2027-01-02T08:47:14+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "be45a1dc121e55b7",
+    "title": "Quinton Barnes et The Kids, le free jazz à l’épreuve de la boucle",
+    "link": "https://unidivers.fr/quinton-barnes-the-kids-killed-free-jazz/",
+    "summary": "Huit instrumentistes enregistrés séparément, un groupe assemblé au montage. Avec The Kids Killed Free Jazz, Quinton Barnes entraîne l’improvisation sur la piste de danse.",
+    "date": "2027-01-02T08:47:14+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "6f9627685ace6b64",
+    "title": "Paul Plut chante Etta, le prénom oublié de sa grand-tante",
+    "link": "https://unidivers.fr/paul-plut-etta/",
+    "summary": "Un dessin d’enfant, une cassette VHS et une lettre retrouvée à Vienne. Avec Etta, Paul Plut remonte le fil de son histoire familiale sous le nazisme.",
+    "date": "2027-01-02T08:47:13+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "e2b0495151a2cc92",
+    "title": "Clubs de courrier, combien coûte le plaisir de recevoir une lettre ?",
+    "link": "https://unidivers.fr/clubs-courrier-copain-club-postal-society/",
+    "summary": "En France et à Halifax, Copain Club et la 3rd Story Postal Society glissent dessins, lettre ou patron dans une enveloppe. Que paie-t-on et que fait-on du courrier reçu ?",
+    "date": "2027-01-02T08:47:13+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "9328227ec598055b",
+    "title": "The Last Night Train. Plus Ovid avance, plus il remonte le temps",
+    "link": "https://unidivers.fr/the-last-night-train/",
+    "summary": "Dans le jeu d’énigmes de Nici Keller Games, une porte sépare Ovid du wagon de marchandises. Que cherche-t-il dans le souvenir de son dernier voyage avec Thera ?",
+    "date": "2027-01-02T08:47:12+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "939f8946e063dd78",
+    "title": "Melbourne. Sur le tapis d’Adriana Hanna, le soleil fait des angles droits",
+    "link": "https://unidivers.fr/melbourne-adriana-hanna-tapis-loom/",
+    "summary": "Sur Ra, les rayons du soleil dessinent la bordure du tapis. À Melbourne, Adriana Hanna a confié à Loom quatre dessins nourris de souvenirs égyptiens, noués à la main au Népal.",
+    "date": "2027-01-02T08:47:12+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "f38c58064006224a",
+    "title": "Hydrogène. Pourquoi laisser passer un peu de courant quand l’électricité coûte cher",
+    "link": "https://unidivers.fr/hydrogene-electrolyseur-usure-courant-veille/",
+    "summary": "Le MIT et Georgia Tech ont comparé deux façons de piloter un électrolyseur pendant 200 heures. Le prix du courant change au quart d’heure, la machine garde la mémoire de ses redémarrages.",
+    "date": "2027-01-02T08:47:11+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "0f0b96fc5121d6d9",
+    "title": "Andong. Le papier qui protégeait les livres habille les vases",
+    "link": "https://unidivers.fr/andong-neunghwaji-papier-reliure-vases-andongdan/",
+    "summary": "En Corée du Sud, Andongdan emprunte aux relieurs de Joseon le neunghwaji, un papier gaufré à la cire et au galet, pour dessiner quatre silhouettes de vase.",
+    "date": "2027-01-02T08:47:11+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "ef9039f066c25572",
+    "title": "Bertolt Brecht entre dans le domaine public. Quelles pièces peut-on jouer en France ?",
+    "link": "https://unidivers.fr/bertolt-brecht-domaine-public/",
+    "summary": "De Fatzer à L’Opéra de quat’sous, les droits des coauteurs, compositeurs et traducteurs changent la donne pour les troupes françaises au 1er janvier 2027.",
+    "date": "2027-01-02T08:47:11+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "1e3506da68e38571",
+    "title": "Le Faou. Chez Nolwenn Faligot, que reste-t-il du costume breton dans un pli ?",
+    "link": "https://unidivers.fr/le-faou-nolwenn-faligot-jupe-kilt-costume-breton/",
+    "summary": "De la jupe-kilt dessinée pour Armor-lux à une mariée de Quimper en 1927, la créatrice du Faou invite à regarder ce que cache un pli de laine.",
+    "date": "2027-01-02T08:47:10+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "4018771af089f814",
+    "title": "Betton. Dans les maisons de verre de Pauline Bétin, le mur fait fenêtre",
+    "link": "https://unidivers.fr/betton-pauline-betin-architectures-verre/",
+    "summary": "De ses photographies des lisières urbaines à ses sculptures en pâte de verre, portrait de Pauline Bétin, installée à Betton et annoncée à ST-ART Bretagne à Rennes.",
+    "date": "2027-01-02T08:47:10+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "5c55634c2b765155",
+    "title": "Dylan Dylan. Avec Ahead Nothing Then Infinite, la piste de danse pour reprendre son souffle",
+    "link": "https://unidivers.fr/dylan-dylan-ahead-nothing-then-infinite/",
+    "summary": "De la panique collective d’Hysteria à la voix troublée de Chris Sam sur City Nights, Dylan Dylan explore la surstimulation dans son troisième album, attendu le 12 février.",
+    "date": "2027-01-02T08:47:09+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "6720f4ad287ac2e6",
+    "title": "Redon. FauWst de Bajour, à qui revient le diable quand on se sépare ?",
+    "link": "https://unidivers.fr/redon-fauwst-bajour/",
+    "summary": "Le 14 janvier au Canal à Redon, Bajour confie à la fille de deux généticiens le récit du pacte qui lui a donné la vie. Une relecture de Faust signée Hector Manuel et le collectif.",
+    "date": "2027-01-02T08:47:08+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "46495ae95d788121",
+    "title": "Vienne. Au Café Central, quel âge a la chaise sur laquelle on s’assoit ?",
+    "link": "https://unidivers.fr/vienne-cafe-central-chaises-thonet/",
+    "summary": "Au palais Ferstel, les chaises Thonet ont retrouvé des tissus aux motifs Backhausen. Du siège au lustre, la rénovation joue sur plusieurs âges du café viennois.",
+    "date": "2027-01-02T08:47:07+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "8b5dd7e5994e4092",
+    "title": "Rennes. Au Frac Bretagne, les élèves de Nelson-Mandela ont mis Avaritia aux voix",
+    "link": "https://unidivers.fr/rennes-avaritia-frac-bretagne-ecole-nelson-mandela/",
+    "summary": "À Beauregard, les CM1-CM2 ont choisi six œuvres sur maquette et imaginé un laboratoire abandonné. Avaritia se découvre au Frac Bretagne jusqu’au 7 février 2027.",
+    "date": "2027-01-02T08:47:07+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "4d84edb36f934dca",
+    "title": "Curitiba. Dans l’ancienne briqueterie, le café s’apprend des deux côtés de la vitre",
+    "link": "https://unidivers.fr/curitiba-cafe-ecole-senac-sao-lourenco/",
+    "summary": "Au parc São Lourenço, une ancienne fabrique de briques accueille un café et deux salles de cours. Une cloison transparente sépare les tables du torréfacteur.",
+    "date": "2027-01-02T08:47:06+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "7b9df3555f3efc40",
+    "title": "Michael Arbenz et 3Body Force rêvent en jazz avec The Butterfly Dream",
+    "link": "https://unidivers.fr/michael-arbenz-3body-force-the-butterfly-dream/",
+    "summary": "Sur le premier disque de 3Body Force, Michael Arbenz confie le songe de Zhuang Zhou à Genevieve Artadi. Du trio aux chœurs, qui accompagne qui ?",
+    "date": "2027-01-02T08:47:06+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "a81595c048ee4dda",
+    "title": "Suède. Comment faire tenir une peinture de Karolina Palmér sur un plateau de bouleau ?",
+    "link": "https://unidivers.fr/karolina-palmer-jamida-plateau-bouleau/",
+    "summary": "Un visage au ras du cadre, cinq millimètres de jeu et une tasse de café. Avec Jamida, la peintre suédoise Karolina Palmér passe de la toile au plateau.",
+    "date": "2027-01-02T08:47:06+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "33d07dd6f65493f8",
+    "title": "Spectacle vivant. À deux ou à trois sur scène, ce que change le Fonpeps en 2027",
+    "link": "https://unidivers.fr/spectacle-vivant-aides-emploi-artistique-fonpeps/",
+    "summary": "Le Fonpeps resserre son aide aux petites jauges. Pour les contrats débutant en 2027, une date suffit, mais le soutien dépend du nombre d’artistes et s’arrête à 300 places.",
+    "date": "2027-01-02T08:47:06+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "1ba2ceeaebf01e50",
+    "title": "Rennes. Au MediaBar de La Paillette, le dessin de presse ouvre la discussion",
+    "link": "https://unidivers.fr/rennes-mediabar-la-paillette-dessin-presse/",
+    "summary": "Le 18 janvier à 18 h 18, six auteurs de dessin de presse inaugurent le MediaBar. À Rennes, le café du théâtre de La Paillette ouvre ses lundis aux médias indépendants et à leurs lecteurs.",
+    "date": "2027-01-02T08:47:05+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "df5de96a555dcdec",
+    "title": "Aides au logement des étudiants de plus de 20 ans. Pourquoi déclarer seul ses revenus ne suffira pas en septembre 2027",
+    "link": "https://unidivers.fr/aides-logement-etudiants-rattachement-fiscal-pension-alimentaire/",
+    "summary": "À loyer égal, deux étudiants de 22 ans auront des droits différents. La pension déduite par les parents et le revenu fiscal par part changent la donne à la rentrée 2027.",
+    "date": "2027-01-02T08:47:05+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "7c19448d21597039",
+    "title": "Près de Saint-Malo, que décident vraiment les jeunes élus ?",
+    "link": "https://unidivers.fr/saint-meloir-saint-jouan-conseils-jeunes-pouvoir-decision/",
+    "summary": "À Saint-Jouan-des-Guérets, une table de ping-pong. À Saint-Méloir-des-Ondes, quatre saynètes sur le handicap. Jusqu’où va le pouvoir des jeunes conseillers ?",
+    "date": "2027-01-02T08:47:05+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "fc938b4024a070ea",
+    "title": "Que fait entendre une robe de Tidjane Tall quand elle bouge ?",
+    "link": "https://unidivers.fr/tidjane-tall-robe-franges-resonance-in-the-room/",
+    "summary": "De La Boule Noire, le cabaret ivoirien de son grand-père, Tidjane Tall a retenu une question de couturier. Comment donner du son à une silhouette ?",
+    "date": "2027-01-02T08:47:04+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "93b187696d033f6e",
+    "title": "No Truce With The Groceries. Mille six cents mots pour acheter des pommes de terre",
+    "link": "https://unidivers.fr/no-truce-with-the-groceries-supermarche/",
+    "summary": "Un jeu de rôle américain enferme toute une campagne électorale dans un chariot. Robert Hightower et Gerald Burke racontent comment une liste de courses est devenue le moteur de No Truce With The Groceries.",
+    "date": "2027-01-02T08:47:03+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "5000d243c9ea2cf4",
+    "title": "Brésil. Quel parfum donner à la saudade ?",
+    "link": "https://unidivers.fr/bresil-saudade-neriage-lenvie-parfum/",
+    "summary": "Du plissé de Neriage à la figue relevée de thym, Rafaella Caniello et Isaac Sinclair explorent la part heureuse du manque dans une eau de parfum signée LENVIE.",
+    "date": "2027-01-02T08:47:02+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "d91ea50a47b64979",
+    "title": "Saint-Malo. Armement de la police municipale, que reste-t-il à décider après le vote ?",
+    "link": "https://unidivers.fr/saint-malo-police-municipale-armement-vote/",
+    "summary": "Le 17 décembre 2026, les élus malouins ont donné un avis favorable à l’armement de la police municipale. Que couvrent les 170 000 € annoncés et qui autorisera chaque agent à porter une arme ?",
+    "date": "2027-01-02T08:47:02+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "ec97c7b06e052671",
+    "title": "Le Gouffre aux chimères de Billy Wilder, le malheur est-il compris dans le prix du billet ?",
+    "link": "https://unidivers.fr/billy-wilder-gouffre-aux-chimeres-information-continu/",
+    "summary": "En 1951, Billy Wilder donne six jours à un journaliste pour faire fortune avec un homme enseveli. Et nous, combien de temps resterons-nous devant le trou ? Le film revient à Rennes le 23 janvier.",
+    "date": "2027-01-02T08:46:53+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "0a8fb8ed65f94294",
+    "title": "Haunted Melody, dix ans entre deux chansons de Sébastien Schuller",
+    "link": "https://unidivers.fr/sebastien-schuller-haunted-melody/",
+    "summary": "De Philadelphie à la Bretagne, Sébastien Schuller a mené deux albums de front. Après Introspection, voici Haunted Melody et deux concerts à Rennes.",
+    "date": "2027-01-02T08:46:52+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "df8e72ae32fe8ed7",
+    "title": "Rennes. Avec Collisions à Beaulieu, peut-on mieux s’entendre sans changer d’avis ?",
+    "link": "https://unidivers.fr/rennes-collisions-dialogue-desaccord-beaulieu/",
+    "summary": "Le 21 janvier à Rennes, Clara Delétraz invite à dialoguer avec quelqu’un qu’on n’aurait pas choisi. Encore faut-il que l’un et l’autre aient choisi de venir.",
+    "date": "2027-01-02T08:46:51+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "a60d3aff1821d5ca",
+    "title": "Du Mississippi au pays malouin, à qui appartiennent les voix que l’on enregistre ?",
+    "link": "https://unidivers.fr/blues-mississippi-bretagne-collectage-voix/",
+    "summary": "Une lettre à Muddy Waters et deux versions d’un chant de marins racontent ce que les collecteurs gardent des voix. À Rennes, une exposition et un concert reviennent sur les racines du blues.",
+    "date": "2027-01-02T08:46:51+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "d6717e4df042c709",
+    "title": "La première toile de John Singer Sargent exposée aux États-Unis montrait Cancale",
+    "link": "https://unidivers.fr/cancale-john-singer-sargent-pecheuses/",
+    "summary": "Un panier disparaît, un garçon change de chapeau. Après son été de 1877 à Cancale, John Singer Sargent peint deux versions de la même grève pour New York et Paris.",
+    "date": "2027-01-02T08:46:51+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "23ed3485d63707cf",
+    "title": "Rennes. Comment Rimini Éditions a retrouvé le Billy Wilder qui manquait à sa collection",
+    "link": "https://unidivers.fr/rennes-rimini-editions-jean-pierre-vasseur/",
+    "summary": "À Rennes, Jean-Pierre Vasseur a attendu des années pour éditer Le Gouffre aux chimères. Deux disques et deux livrets racontent l’économie fragile du cinéma de patrimoine.",
+    "date": "2027-01-02T08:46:51+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "f3151c71b165d24a",
+    "title": "Val d’Ille-Aubigné. Que recouvrent les 293 ménages accompagnés par Pass’Réno ?",
+    "link": "https://unidivers.fr/val-ille-aubigne-pass-reno-menages-travaux/",
+    "summary": "Du premier devis au paiement du solde, que sait-on des travaux entrepris par les 293 ménages accompagnés en 2025 dans le Val d’Ille-Aubigné ?",
+    "date": "2027-01-02T08:46:50+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "c7be0382be3b4475",
+    "title": "Saint-Jacques-de-la-Lande. La Dette de Vincent Collet en six draps de lin",
+    "link": "https://unidivers.fr/saint-jacques-aire-libre-vincent-collet-la-dette/",
+    "summary": "À l’Aire Libre, Vincent Collet prépare La Dette. Cinq millénaires d’histoire tiennent sur six draps de lin. Reste à savoir ce qu’un père doit à son enfant.",
+    "date": "2027-01-02T08:46:50+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "416589126358a765",
+    "title": "Saint-Jacques-de-la-Lande. Sereine interroge le silence autour de l’inceste",
+    "link": "https://unidivers.fr/saint-jacques-sereine-cecil-barbedette-inceste-aire-libre/",
+    "summary": "Le 21 janvier à l’Aire Libre, la compagnie Dana présente une étape de Sereine. Du chant des sirènes à la parole sur l’inceste, Cecil Barbedette questionne notre écoute.",
+    "date": "2027-01-02T08:46:50+00:00",
+    "source": "UniDivers",
+    "category": "culture"
+  },
+  {
+    "id": "336cc8782714c1e3",
+    "title": "La circulation des trains reprend en Bretagne après la tempête Éric, la ligne Rennes - Le Mans perturbée jusqu'à lundi",
+    "link": "https://www.ici.fr/bretagne/ille-et-vilaine-35/rennes/la-circulation-des-trains-reprend-en-bretagne-apres-le-passage-de-la-tempete-eric-1085306?at_medium=lien_RSS&at_locale=20",
+    "summary": "Après plus de 24 heures sans le moindre train, la SNCF annonce ce samedi 2 janvier la reprise progressive du trafic ferroviaire en Bretagne. La tempête Éric a causé d'importants dégâts sur la ligne Rennes-Le Mans, ce qui engendre de fortes perturbations pendant plusieurs jours.",
+    "date": "2027-01-02T08:35:27+00:00",
     "source": "ICI Breizh Izel",
     "category": "radio-tv"
   },
   {
-    "id": "e23c44a532cdb046",
-    "title": "Tempête Éric : 63.000 foyers privés de courant en Bretagne, pas de dégâts majeurs signalés",
+    "id": "b93ddb4979f83345",
+    "title": "[REDIFFUSION] Vous pouvez être réalisateur d'un jour !",
+    "link": "https://www.ici.fr/emissions/l-invite-du-week-end-ici-breizh-izel/rediffusion-vous-pouvez-etre-realisateur-d-un-jour-1002769?at_medium=lien_RSS&at_locale=20",
+    "summary": "Kino, en breton c'est le cinéma et Ty-Kino c'est un projet porté par notre invité du jour : Nicolas Jules-Gaston.",
+    "date": "2027-01-02T07:40:00+00:00",
+    "source": "ICI Breizh Izel",
+    "category": "radio-tv"
+  },
+  {
+    "id": "645497c6163b4afd",
+    "title": "Tempête Éric : 130mm de pluie en Gironde, 350.000 foyers toujours privés d'électricité en France",
+    "link": "https://www.ici.fr/infos/meteo/tempete-eric-plusieurs-communes-inondees-dans-les-landes-300-personnes-evacuees-en-gironde-9494263?at_medium=lien_RSS&at_locale=20",
+    "summary": "Après une nuit en vigilance rouge \"pluie-inondation\", les préfectures des Landes et de la Gironde appellent à la plus grande vigilance, notamment sur les routes et aux abords des plus \"petits ruisseaux\". Dans l'Est, la tempête provoque de grosses chutes de neige.",
+    "date": "2027-01-02T07:18:42+00:00",
+    "source": "ICI Breizh Izel",
+    "category": "radio-tv"
+  },
+  {
+    "id": "e326a0851c2fe52a",
+    "title": "Tempête Éric : 47.00 foyers privés de courant en Bretagne, pas de dégâts majeurs signalés",
     "link": "https://www.ici.fr/bretagne/tempete-eric-18-000-foyers-prives-de-courant-a-la-mi-journee-en-bretagne-pas-de-degats-majeurs-signales-2496792?at_medium=lien_RSS&at_locale=20",
-    "summary": "Quelque 63.000 foyers sont encore privés de courant en Bretagne à la suite du passage de la tempête Éric, annonce Enedis vendredi 1er janvier. En France, ce sont 550.000 clients sans électricité.",
+    "summary": "Quelque 47.000 foyers sont encore privés de courant en Bretagne à la suite du passage de la tempête Éric, annonce Enedis ce samedi 2 janvier. En France, ce sont 350.000 clients sans électricité.",
     "date": "2027-01-01T14:57:24+00:00",
     "source": "ICI Breizh Izel",
     "category": "radio-tv"
@@ -738,15 +1683,6 @@
     "category": "independants"
   },
   {
-    "id": "e00d321986a52b73",
-    "title": "Tempête Éric : privés de bateaux pour le réveillon, les Ouessantins partagés entre colère, déception et résignation",
-    "link": "https://www.ici.fr/bretagne/finistere-29/ouessant/prives-de-bateaux-pour-le-reveillon-les-ouessantins-partages-entre-colere-deception-et-resignation-3735134?at_medium=lien_RSS&at_locale=20",
-    "summary": "En raison du passage de la tempête Eric qui va provoquer une forte houle en mer d'Iroise, les liaisons de la Penn Ar Bed sont suspendues du 31 décembre au 1ᵉʳ janvier vers les îles de la mer d'Iroise. Des annulations qui tombent mal et agacent certains. La compagnie met en avant la sécurité.",
-    "date": "2026-12-30T16:23:45+00:00",
-    "source": "ICI Breizh Izel",
-    "category": "radio-tv"
-  },
-  {
     "id": "306a41a1ae4217ad",
     "title": "Crash d'un hélicoptère bombardier d'eau. Ce que dit le rapport d'enquête",
     "link": "https://france3-regions.franceinfo.fr/bretagne/finistere/quimper/crash-d-un-helicoptere-bombardier-d-eau-ce-que-dit-le-rapport-d-enquete-3473279.html",
@@ -817,15 +1753,6 @@
     "date": "2026-12-30T07:00:00+00:00",
     "source": "NHU Bretagne",
     "category": "culture"
-  },
-  {
-    "id": "a762b4f1c5703c49",
-    "title": "\"C'est un élan\" : l'Institut polaire français va fusionner avec l'Ifremer et lance une campagne de recrutement",
-    "link": "https://www.ici.fr/emissions/l-invite-actu-ici-breizh-izel/c-est-un-elan-l-institut-polaire-francais-va-fusionner-avec-l-ifremer-et-lance-une-campagne-de-recrutement-8113960?at_medium=lien_RSS&at_locale=20",
-    "summary": "David Renault est le directeur de l'institut polaire français Paul-Émile Victor, basé à Plouzané. Entre recrutement et fusion avec l'Ifremer au 1er janvier, il a accepté de revenir sur les prochains enjeux pour l'IPEV, ce mercredi 30 décembre 2026.",
-    "date": "2026-12-30T06:45:00+00:00",
-    "source": "ICI Breizh Izel",
-    "category": "radio-tv"
   },
   {
     "id": "bbd213584bec2c10",
@@ -1305,87 +2232,6 @@
     "category": "culture"
   },
   {
-    "id": "a97f023dacc11f39",
-    "title": "DJ Sabrina The Teenage DJ, les trois heures et cinquante-sept secondes de Mystic",
-    "link": "https://unidivers.fr/dj-sabrina-teenage-dj-mystic/",
-    "summary": "Sur Bandcamp, les 28 titres de Mystic tiennent dans un téléchargement ou sur quatre faces de cassette. Une affaire de durée et d’indépendance.",
-    "date": "2026-12-28T13:27:00+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "ab74dd5ffd560d54",
-    "title": "Pont-de-Buis. NobelSport veut produire davantage, la Douffine aura-t-elle assez d’eau en été ?",
-    "link": "https://unidivers.fr/pont-de-buis-consultation-industrie-environnement/",
-    "summary": "Dans une commune où l’industrie fournit plus d’un emploi sur deux, la commission locale de l’eau demande à NobelSport de revoir son projet. Le public a jusqu’au 5 janvier 2027 pour intervenir.",
-    "date": "2026-12-28T13:27:00+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "a330737987791585",
-    "title": "Nice. Dans La Belle au bois dormant de Pontus Lidberg, les danseurs portent leur visage d’enfant",
-    "link": "https://unidivers.fr/nice-pontus-lidberg-belle-bois-dormant/",
-    "summary": "À l’Opéra de Nice, Pontus Lidberg confie à Carabosse le rôle de l’hiver. Sous leurs masques, les danseurs retrouvent les gestes de leur enfance.",
-    "date": "2026-12-28T13:27:00+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "cdebcc542f785c68",
-    "title": "Le Rheu. Gaëlle Duhazé prête une voix aux bêtes et un visage aux peurs",
-    "link": "https://unidivers.fr/le-rheu-gaelle-duhaze-bestiaire-sensible/",
-    "summary": "À L’Autre Lieu, Bestiaire sensible invite à découvrir le dessin de Gaëlle Duhazé. De Chaton Pâle à Archibald, comment donner corps à ce qui se passe en dedans ?",
-    "date": "2026-12-28T13:26:59+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "69e7601c8b3e839c",
-    "title": "Bretagne. Ce que nous racontent les 81 562 oiseaux de nos jardins",
-    "link": "https://unidivers.fr/bretagne-oiseaux-jardins-comptage/",
-    "summary": "Le rougegorge familier fréquente presque tous les jardins, l’étourneau sansonnet arrive en bande. Comment lire les résultats du comptage en Bretagne et en Loire-Atlantique ?",
-    "date": "2026-12-28T13:26:58+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "4f66eba7911d5517",
-    "title": "Rennes. Les Ateliers du Vent prêtent la scène, qui paie le temps de créer ?",
-    "link": "https://unidivers.fr/rennes-ateliers-vent-temps-creation/",
-    "summary": "Huit projets seront accueillis aux Ateliers du Vent en 2027-2028. Du Plateau au Container jaune, ce que le prêt d’un lieu change au budget des artistes.",
-    "date": "2026-12-28T13:26:58+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "98c000164e53663e",
-    "title": "Mordelles. Pierre Aubin, le peintre qui faisait déménager les maisons dans l’eau",
-    "link": "https://unidivers.fr/mordelles-pierre-aubin-peintre-retrouve/",
-    "summary": "Un cousin de Pierre Aubin a réuni plus de cinquante œuvres. Des rives du Meu aux quais de Douarnenez, portrait d’un peintre breton que la critique comparait à Cézanne.",
-    "date": "2026-12-28T13:26:58+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "e61a51a0efbad62e",
-    "title": "Rennes. Après le Data Challenge, que reste-t-il du travail des étudiants ?",
-    "link": "https://unidivers.fr/rennes-data-challenge-devenir-prototypes/",
-    "summary": "Au CHU de Rennes, un prix a distingué un travail étudiant sur le bilan carbone. Pour en mesurer la portée, il faudrait pouvoir refaire le calcul un an après.",
-    "date": "2026-12-28T13:26:57+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "3d32d26156fec0c9",
-    "title": "Vilaine. Vingt-cinq ans de prévention des inondations : qu’est devenu le programme de curage de 2005 ?",
-    "link": "https://unidivers.fr/vilaine-inondations-ppri-curage-2005-enquete/",
-    "summary": "En 2005, un programme de curage de deux biefs de la Vilaine était validé. Vingt ans plus tard, l’enquête d’Unidivers retrace son devenir et interroge la prévention des inondations à l’heure de la révision du PPRI.",
-    "date": "2026-12-28T13:19:40+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
     "id": "83ec9dba015019b2",
     "title": "Un monument pour les Bretons en Andalousie",
     "link": "https://armen.bzh/2026/12/28/andalousie-bretagne-commerce-des-toiles-espagne-moyen-age/",
@@ -1449,60 +2295,6 @@
     "category": "culture"
   },
   {
-    "id": "0e10ffd51e480e31",
-    "title": "Deezer : qui décide de la frontière entre musique humaine et musique générée ?",
-    "link": "https://unidivers.fr/deezer-musique-ia-frontiere-creation/",
-    "summary": "Deezer a lancé un filtre facultatif des musiques entièrement générées par IA dans les résultats de recherche. Qui définit cette frontière et que change-t-elle pour les artistes ?",
-    "date": "2026-12-27T11:46:51+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "31620cf76eeb9bb3",
-    "title": "Paris. À l’Opéra, la grève éclaire les métiers de l’ombre",
-    "link": "https://unidivers.fr/paris-opera-greve-metiers-ombre/",
-    "summary": "Les annulations de Noël au Palais Garnier et à Bastille, après plusieurs spectacles joués sous une forme réduite, rappellent combien la création lyrique et chorégraphique dépend des métiers techniques. Derrière le conflit salarial se dessine toute une économie du geste, de la précision et du temps collectif.",
-    "date": "2026-12-27T11:46:51+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "810135e74b23f3f3",
-    "title": "La Légende de Zelda : comment filmer un monde que l’on avait appris à explorer ?",
-    "link": "https://unidivers.fr/zelda-adaptation-cinema-exploration/",
-    "summary": "Le film de Wes Ball, attendu le 28 avril 2027, transpose quarante ans d’aventures de Nintendo au cinéma. Son défi : faire d’un royaume parcouru librement une histoire à regarder, sans sacrifier le plaisir de la découverte.",
-    "date": "2026-12-27T11:46:50+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "7b128244587fe9c3",
-    "title": "George Michael, dix ans après : la pop n’a pas à s’excuser d’être populaire",
-    "link": "https://unidivers.fr/george-michael-pop-soul-dix-ans/",
-    "summary": "Dix ans après la mort de George Michael, le 25 décembre 2016, une biographie et un documentaire rouvrent le débat sur le musicien de Wham! devenu auteur, compositeur et producteur de premier plan. De Faith à Older, son œuvre invite à revoir la hiérarchie des genres et la vieille opposition entre succès populaire et ambition artistique.",
-    "date": "2026-12-27T11:46:50+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "92931849128432b9",
-    "title": "Offenbach au réveillon : La Vie parisienne sort les groins et les plumes",
-    "link": "https://unidivers.fr/offenbach-vie-parisienne-valerie-lesort-reveillon/",
-    "summary": "Le 31 décembre à 21 h 05, France 5 diffuse La Vie parisienne mise en scène par Valérie Lesort au Théâtre du Châtelet. Sous les plumes et les groins de la troupe de la Comédie-Française, l’opéra-bouffe d’Offenbach retrouve le mordant d’une satire des appétits humains.",
-    "date": "2026-12-27T11:46:49+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "ff2d30fed9bd5783",
-    "title": "Une famille de Singapour : un toit, des nouilles et l’art de devenir adulte",
-    "link": "https://unidivers.fr/une-famille-de-singapour-anthony-chen-logement/",
-    "summary": "Anthony Chen achève sa trilogie singapourienne par une saga de famille recomposée. Sorti le 23 décembre, son film invite à lire la cité-État à travers ses appartements, ses cuisines populaires et les aspirations de deux générations.",
-    "date": "2026-12-27T11:46:49+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
     "id": "6f9720741a574581",
     "title": "A Lire. Jean-Luc Bannalec, noir sur Ouessant",
     "link": "https://armen.bzh/2026/12/27/bretagne-bannalec-polar-allemand-ouessant/",
@@ -1548,87 +2340,6 @@
     "category": "culture"
   },
   {
-    "id": "0710633c7ee8e8b6",
-    "title": "Finistère. Tévennec, le phare breton qui prête ses pierres à Harry Potter",
-    "link": "https://unidivers.fr/finistere-tevennec-decor-cinema/",
-    "summary": "Dans la nouvelle série Harry Potter, lancée le 25 décembre par HBO, un îlot du raz de Sein fournit la matière d’un décor. Des prises de vues de 441 Pictures à la modélisation de Ride FX, retour sur la métamorphose d’une maison-phare bien réelle.",
-    "date": "2026-12-26T15:53:12+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "0a48483a52147f5d",
-    "title": "Paris. Gersaint, le vêtement ancien a de l’avenir",
-    "link": "https://unidivers.fr/paris-gersaint-vintage-mode-creation/",
-    "summary": "Rue de Richelieu, Gauthier Borsarello et Bali Barret ont ouvert une boutique où des vêtements anciens côtoient leurs créations. Gersaint fait de l’histoire du textile une matière à travailler, au risque de bousculer les frontières du luxe et de la seconde main.",
-    "date": "2026-12-26T15:53:11+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "caf205f5f052525f",
-    "title": "Tokyo. RAWROW, la valise qui ne demande qu’à repartir",
-    "link": "https://unidivers.fr/tokyo-rawrow-valise-reparable/",
-    "summary": "À Shibuya, la première boutique permanente japonaise de RAWROW, ouverte le 25 décembre 2026, reçoit aussi les bagages à réparer. La marque coréenne remet ainsi une question de design au centre du voyage : que devient un objet lorsque l’une de ses pièces cesse de fonctionner ?",
-    "date": "2026-12-26T15:53:11+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "c191ea3062f961d0",
-    "title": "Lee Jimin, l’art de coudre le pain et les souvenirs de table à Séoul",
-    "link": "https://unidivers.fr/seoul-lee-jimin-sculptures-textiles-table/",
-    "summary": "À Séoul, l’artiste Lee Jimin façonne des baguettes, des croissants et des tomates en textile translucide. Ses sculptures creuses donnent corps à ce qui demeure d’un repas lorsque les assiettes sont vides : la mémoire des gestes et de l’hospitalité.",
-    "date": "2026-12-26T15:53:10+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "3669fc00510e3687",
-    "title": "LS Gomma : quand le caoutchouc se fait lumière",
-    "link": "https://unidivers.fr/ls-gomma-luminaire-caoutchouc-translucide/",
-    "summary": "Installé à Milan, le designer britannique Joel Muggleton travaille le polyuréthane et le treillis métallique comme un sculpteur. Ses luminaires Ghost bouleversent les conventions de l’abat-jour et font de la lumière le révélateur d’un geste de fabrication.",
-    "date": "2026-12-26T15:53:10+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "f0684b51bac5d62b",
-    "title": "Japon. De Tokyo à Sabae, les lunettes OWNDAYS et l’art du détail",
-    "link": "https://unidivers.fr/tokyo-owndays-lunettes-artisanat/",
-    "summary": "L’ouverture d’une boutique OWNDAYS à Shimokitazawa remet en lumière la lunetterie de Sabae : un savoir-faire collectif où celluloïd, métal et travail de précision font d’un objet quotidien une affaire de design.",
-    "date": "2026-12-26T15:53:10+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "015322dcfbeddf81",
-    "title": "L’Âge d’homme : Alia Harbi, la douceur du yak et le fil du Népal",
-    "link": "https://unidivers.fr/alia-harbi-age-homme-yak-nepal/",
-    "summary": "Après Ketiketa, Alia Harbi lance L’Âge d’homme, une maison de maille masculine qui travaille le duvet de yak sans teinture avec les ateliers de la vallée de Katmandou. Un vestiaire qui fait de la souplesse une affaire de matière autant que de tempérament.",
-    "date": "2026-12-26T15:53:09+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "2b76f9ad1f2b0d42",
-    "title": "ABRA : Abraham Ortuño Perez, les chaussures qui jouent avec la mémoire",
-    "link": "https://unidivers.fr/abra-chaussure-imaginaire-abraham-ortuno/",
-    "summary": "Des ballerines à pointes métalliques aux escarpins qui se portent sur la tête, Abraham Ortuño Perez fait de la chaussure un territoire d’invention. Fondateur d’ABRA et futur directeur créatif de Camper et Camperlab, le créateur espagnol puise dans l’enfance pour déranger les bonnes manières du vestiaire.",
-    "date": "2026-12-26T15:53:08+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "ddca2ad9d46af8c4",
-    "title": "Beyrouth. Shaha Raphael, la géologie à l’échelle du quotidien",
-    "link": "https://unidivers.fr/beyrouth-shaha-raphael-design-geologie/",
-    "summary": "De la bague moulée sur un coquillage au mobilier sculpté dans le basalte, l’architecte et designer libanaise Shaha Raphael explore les formes que le temps imprime à la matière. Récompensée à Doha en novembre 2026 pour Low Tide, elle renouvelle le dialogue entre dessin numérique et savoir-faire artisanaux.",
-    "date": "2026-12-26T15:53:08+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
     "id": "55cb30be5332bee3",
     "title": "Glané pour vous en décembre 2026 : des écoles polluées au radon",
     "link": "https://splann.org/glane-pour-vous-en-decembre-2026-des-ecoles-polluees-au-radon/",
@@ -1636,357 +2347,6 @@
     "date": "2026-12-26T15:13:08+00:00",
     "source": "Splann !",
     "category": "independants"
-  },
-  {
-    "id": "ace0e45ffd5e82b8",
-    "title": "Valentin Denis, de la nature de la modernité à la modernité de la nature",
-    "link": "https://unidivers.fr/valentin-denis-nature-modernite-descola-latour/",
-    "summary": "Qu’est-ce qui sépare Philippe Descola et Bruno Latour ? Valentin Denis restitue une controverse qui engage notre manière de penser les relations entre humains et non-humains.",
-    "date": "2026-12-26T13:26:00+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "7dd0f0678285835d",
-    "title": "Rennes. Les Échappées culturelles du Crous : un billet gratuit, et après ?",
-    "link": "https://unidivers.fr/rennes-crous-echappees-culturelles/",
-    "summary": "À Rennes, les Échappées culturelles du Crous proposent aux étudiants des spectacles, des visites de coulisses et des ateliers gratuits. Une politique de médiation qui répond à une autre inégalité, moins visible que celle des revenus : la possibilité de se rendre disponible et de se sentir chez soi dans un lieu culturel.",
-    "date": "2026-12-26T13:25:17+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "b1aea06bbd82af9f",
-    "title": "Vietnam. Dreamy Lớp, la lampe de BằNG qui multiplie la lumière",
-    "link": "https://unidivers.fr/vietnam-dreamy-lop-bang-lampe/",
-    "summary": "Distinguée par les lecteurs de designboom le 21 décembre 2026, Dreamy Lớp, du studio vietnamien BằNG, fait danser une sphère immobile entre des plaques d’acrylique irisé. Une petite leçon d’optique, d’intelligence constructive et de design que l’on peut garder.",
-    "date": "2026-12-26T13:25:14+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "ec34f401e5d61491",
-    "title": "Rennes. Ty Graff, 40 logements intermédiaires à la Brasserie Saint-Hélier",
-    "link": "https://unidivers.fr/rennes-ty-graff-logements-intermediaires/",
-    "summary": "Quatorze lots de travaux attribués, une livraison visée en 2028 : le projet Ty Graff à Rennes prévoit 40 logements intermédiaires et une pharmacie. Décryptage du dispositif entre HLM et marché privé.",
-    "date": "2026-12-26T13:25:13+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "a4c44b3263410d8b",
-    "title": "Rennes. Tout part du ventre : quand l’école remue les objets",
-    "link": "https://unidivers.fr/rennes-tout-part-du-ventre-ecole/",
-    "summary": "Le 26 mars 2027, au Théâtre du Cercle à Rennes, la compagnie Des gens comme tout le monde fait du théâtre d’objets et de matière un langage des émotions scolaires. Dès 8 ans.",
-    "date": "2026-12-26T13:25:13+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "399404f8c0e28c96",
-    "title": "Taïwan. Lupinus, le luminaire qui pousse couche après couche",
-    "link": "https://unidivers.fr/taiwan-lawrence-yen-lupinus-luminaire/",
-    "summary": "Lauréate du prix du public dans la division professionnelle de LAMP 2026, Lupinus, de Lawrence Yen (HyleLand), exploite les strates de l’impression 3D pour créer un luminaire aux lignes végétales et à la lumière singulière.",
-    "date": "2026-12-26T13:25:13+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "3a3a5b8acc3556de",
-    "title": "Londres. Chez B. Penhale, les recettes britanniques et irlandaises changent de table",
-    "link": "https://unidivers.fr/londres-penhale-design/",
-    "summary": "À Smithfield, Elliot Hashtroudi ressuscite des recettes de famille, de la soupe écossaise au coddle de Dublin. Derrière le décor victorien de B. Penhale se dessine une histoire sociale de la cuisine, de ses ingrédients modestes et de leur nouvelle valeur.",
-    "date": "2026-12-26T13:24:45+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "b355191604883e0c",
-    "title": "Guingamp et Pabu. Reconstruire l’hôpital sans hypothéquer ses soins",
-    "link": "https://unidivers.fr/guingamp-pabu-hopital-reconstruction-finances/",
-    "summary": "À Guingamp et Pabu, le projet de modernisation hospitalière de 101 millions d’euros se heurte à des comptes durablement déficitaires. Le rapport de la chambre régionale des comptes de Bretagne, publié le 21 décembre 2026, oblige à repenser ensemble le financement du chantier, les conditions de travail et l’accès aux soins de toute une population.",
-    "date": "2026-12-26T13:24:45+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "3ca1ecfe05dd2593",
-    "title": "Cecilie Bahnsen et Alpha Industries : quand le bomber militaire cultive des roses",
-    "link": "https://unidivers.fr/cecilie-bahnsen-alpha-industries-bomber-rose/",
-    "summary": "En décembre 2026, la créatrice danoise Cecilie Bahnsen et l’équipementier américain Alpha Industries revisitent le MA-1 : fleurs découpées au laser, écussons botaniques et doublure de soie. Une rencontre transatlantique qui dit beaucoup de la façon dont la mode réinvente l’uniforme.",
-    "date": "2026-12-26T13:24:45+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "7427fa4319dc8ccf",
-    "title": "Pologne. Loop Lamp, les deux lumières aimantées d’Aleksandra Kania",
-    "link": "https://unidivers.fr/pologne-aleksandra-kania-loop-lamp/",
-    "summary": "Doublement distinguée au concours international L A M P 2026, l’étudiante polonaise Aleksandra Kania a imaginé un luminaire nomade inspiré d’un ancien jouet : deux petites sources de lumière reliées par un cordon textile, que l’on agence au gré des besoins.",
-    "date": "2026-12-26T13:24:45+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "284698046c5c2234",
-    "title": "Paris. Remember Me, que reste-t-il de nous dans les photographies ?",
-    "link": "https://unidivers.fr/paris-remember-me-bourse-commerce/",
-    "summary": "À la Bourse de Commerce, Irving Penn et Barbara Kruger se répondent dans une exposition consacrée à deux siècles de photographie. Entre les visages fixés sur le papier et les mots qui interpellent le visiteur, une question demeure : qui demande à être retenu, celui que l’on photographie, celui qui photographie ou celui qui collectionne ?",
-    "date": "2026-12-26T13:24:44+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "2c12369d7227a0ef",
-    "title": "Paris. À Notre-Dame, les vitraux de Claire Tabouret à l’épreuve du sacré",
-    "link": "https://unidivers.fr/paris-notre-dame-vitraux-tabouret-sacre/",
-    "summary": "Bénies le 7 décembre 2026 à Notre-Dame de Paris, les six verrières de Claire Tabouret et de l’atelier Simon-Marq racontent la Pentecôte. Du visage de Marie dessiné sur le papier à sa métamorphose dans le verre, elles invitent à interroger ce qui fait d’une peinture une œuvre de lumière et d’une foule une assemblée.",
-    "date": "2026-12-26T13:24:43+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "90050b240d2a5fbd",
-    "title": "Paris. Les secrets de l’Alhambra, l’eau qui fait parler le paradis",
-    "link": "https://unidivers.fr/paris-secrets-alhambra-ima/",
-    "summary": "À l’Institut du monde arabe, une réplique de la fontaine des Lions dévoile l’art hydraulique, la poésie et les ambitions politiques de l’Alhambra de Muhammad V.",
-    "date": "2026-12-26T13:24:43+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "f33facaf58b9576b",
-    "title": "Paris. Georges Kars, le peintre qui donnait du poids à la couleur",
-    "link": "https://unidivers.fr/paris-georges-kars-mahj/",
-    "summary": "Au musée d’art et d’histoire du Judaïsme, une rétrospective fait redécouvrir Georges Kars (1880-1945). De ses compositions cubisantes aux figures de l’entre-deux-guerres, le peintre tchèque invite à relire l’École de Paris à travers les échanges artistiques avec l’Europe centrale.",
-    "date": "2026-12-26T13:24:42+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "574f48f5956a0010",
-    "title": "Paris. Planète Océan, faut-il immerger le spectateur pour lui faire aimer la mer ?",
-    "link": "https://unidivers.fr/paris-planete-ocean-atelier-lumieres/",
-    "summary": "À l’Atelier des Lumières, une descente numérique des récifs aux grands fonds confronte le corps du spectateur à l’immensité marine. Entre science, animation et spectacle, que nous apprend cette manière de voir l’océan ?",
-    "date": "2026-12-26T13:24:42+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "fc6c8eecc59b8148",
-    "title": "Ille-et-Vilaine. Maisons fissurées : ce que change la reconnaissance de catastrophe naturelle",
-    "link": "https://unidivers.fr/ille-et-vilaine-maisons-fissurees-catnat/",
-    "summary": "Vingt-cinq communes d’Ille-et-Vilaine sont reconnues en état de catastrophe naturelle pour la sécheresse de 2026. De la géologie des sous-sols à l’expertise des habitations, voici ce que cet arrêté change pour les propriétaires et les limites de la garantie.",
-    "date": "2026-12-26T13:24:41+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "ce5ff2e54abf6277",
-    "title": "Rennes. Images de Justice 2027 : le documentaire met la démocratie en campagne",
-    "link": "https://unidivers.fr/rennes-images-justice-democratie-campagne/",
-    "summary": "Du 7 au 24 janvier 2027, le festival Images de Justice de Comptoir du Doc interroge la vitalité démocratique à Rennes. Des assemblées villageoises de Saillans aux élections dominicaines, des films, des rencontres et une compétition invitent à considérer la politique autrement qu’à travers les seules urnes.",
-    "date": "2026-12-26T13:24:40+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "a922768b4c79ad2a",
-    "title": "Rennes. Lionel Chouin, de Bleu de chauffe à l’épreuve du trait",
-    "link": "https://unidivers.fr/rennes-lionel-chouin-bleu-de-chauffe/",
-    "summary": "En janvier 2027, dix planches originales du roman graphique Bleu de chauffe de Lionel Chouin se partagent entre la Maison du Ronceray et la bibliothèque Landry. Une occasion de remonter du livre imprimé au geste du dessinateur, dans une fiction où les luttes ouvrières et la révolte punk se rencontrent en 1983.",
-    "date": "2026-12-26T13:24:39+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "1003b654beb8adf4",
-    "title": "Quimper. Moya, le cirque sud-africain ou l’art de se porter les uns les autres",
-    "link": "https://unidivers.fr/quimper-moya-cirque-zip-zap/",
-    "summary": "Du 12 au 15 janvier 2027, le Zip Zap Circus présente Moya au Théâtre de Cornouaille, dans le cadre de Circonova. Derrière les acrobaties et les danses sud-africaines, plus de trente ans d’expérience pédagogique ont donné naissance à une compagnie professionnelle pour laquelle la confiance est aussi une technique de scène.",
-    "date": "2026-12-26T13:24:39+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "d2de055820cb57bf",
-    "title": "Chevalier solitaire : les dés de la Table ronde",
-    "link": "https://unidivers.fr/chevalier-solitaire-jeu-arthurien/",
-    "summary": "Avec Chevalier solitaire, Florent Chevalier propose de devenir le héros et le conteur d’une même aventure. Ce jeu de rôle sans meneur, annoncé pour janvier 2027, fait des deux Bretagnes arthuriennes le territoire d’une épopée personnelle, où le hasard a voix au chapitre et où la légende survit à la mort du chevalier.",
-    "date": "2026-12-26T13:24:39+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "36c470d518beb75c",
-    "title": "Watson & Holmes : The Lost Diaries, qui a le droit de savoir ?",
-    "link": "https://unidivers.fr/watson-holmes-lost-diaries-enquete/",
-    "summary": "Dix nouvelles affaires, quatre façons d’enquêter : attendu en français en janvier 2027, le jeu de Jesús Torres Castro transforme la circulation des indices en ressort de la déduction. Être le premier à comprendre ou comprendre ensemble, ce n’est plus tout à fait le même métier.",
-    "date": "2026-12-26T13:24:38+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "ec83432e2e3ceb46",
-    "title": "Rennes. Kristell Trego : philosopher en terre d’Islâm, au-delà des frontières de langue",
-    "link": "https://unidivers.fr/rennes-kristell-trego-philosophie-arabe/",
-    "summary": "Le 15 janvier 2027 à Beaulieu, Kristell Trego consacrera une masterclass à la philosophie en terre d’Islâm. Une invitation à suivre les voyages des textes et les débats entre les traditions arabe et latine.",
-    "date": "2026-12-26T13:24:38+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "d5f46b5b33f3117b",
-    "title": "Du clinker en vingt secondes : quand le béton usagé redevient ciment",
-    "link": "https://unidivers.fr/berkeley-clinker-plasma-recyclage-beton/",
-    "summary": "En Californie, des chercheurs ont obtenu en quelques secondes le composant essentiel du ciment grâce à un plasma alimenté par micro-ondes. L’intérêt de cette prouesse est aussi chimique qu’énergétique : elle ouvre la voie à la régénération du liant des bétons démolis. Mais passer de quelques grammes à des milliers de tonnes change considérablement la mesure du problème.",
-    "date": "2026-12-26T13:24:19+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "9ccea0711aa8cac1",
-    "title": "Rennes. A.N.G.S.T. : comment le cirque met la peur en équilibre",
-    "link": "https://unidivers.fr/rennes-angst-cirque-peur/",
-    "summary": "Le dimanche 17 janvier 2027, Lillico accueille à Rennes A.N.G.S.T., un duo de cirque de Lucas Bergandi et Clément Dazin. Sur un fil de fer et autour du salto arrière, la compagnie La Main de l’Homme fait de la peur une matière à partager, à interroger et à mettre en mouvement.",
-    "date": "2026-12-26T13:24:19+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "d60c1e4f54600ff6",
-    "title": "Rennes. Everybody to Kenmure Street, quand les images font mémoire commune",
-    "link": "https://unidivers.fr/rennes-kenmure-street-cameras-rebelles/",
-    "summary": "Le 16 janvier 2027, le festival Caméras Rebelles projette à l’Arvor le documentaire de Felipe Bustos Sierra sur une mobilisation populaire à Glasgow. Des vidéos de téléphones au grand écran, une même journée change de portée : ce qui fut un appel au secours devient une histoire collective, à discuter avec la politiste Sylvie Ollitrault.",
-    "date": "2026-12-26T13:24:19+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "4b060fcd1814ed7d",
-    "title": "Une batterie à avaler : quand les implants électroniques se mettent aux nouilles",
-    "link": "https://unidivers.fr/shanghai-batterie-ingerable-implant-experimental/",
-    "summary": "Des chercheurs chinois ont mis au point une minuscule pile souple, semblable à une nouille, destinée à alimenter des appareils implantés par voie digestive. L’étude publiée le 17 décembre 2026 dans Science ouvre une perspective audacieuse : renouveler la source d’énergie sans remplacer le dispositif médical. Les essais restent précliniques.",
-    "date": "2026-12-26T13:24:18+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "6be280eb6170a4ea",
-    "title": "Scoliose : SurgeryPal, une application pour retrouver le fil de sa vie après l’opération",
-    "link": "https://unidivers.fr/seattle-surgerypal-recuperation-scoliose-adolescents/",
-    "summary": "Une étude américaine menée auprès de 430 adolescents montre qu’un accompagnement cognitivo-comportemental sur smartphone après une chirurgie du rachis réduit modestement la gêne liée à la douleur, sans en diminuer significativement l’intensité.",
-    "date": "2026-12-26T13:24:18+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "25152a0b374129e3",
-    "title": "Indemnisable, indemnisé, en emploi : les trois visages du chômage en France",
-    "link": "https://unidivers.fr/france-chomage-indemnisable-indemnise-emploi/",
-    "summary": "Fin 2025, 4,4 millions d’inscrits à France Travail ont des droits à une allocation chômage, mais 3,1 millions seulement sont indemnisés. Près de la moitié des premiers ont travaillé durant le mois. La Dares éclaire une réalité sociale qui déborde largement l’opposition entre emploi et chômage, et une rupture statistique liée aux nouvelles inscriptions de 2025.",
-    "date": "2026-12-26T13:24:17+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "97bb663025193846",
-    "title": "Maladie de Charcot : le pourcentage qui se prenait pour une preuve",
-    "link": "https://unidivers.fr/maladie-charcot-statistiques-causalite/",
-    "summary": "Les données françaises ne montrent pas d’explosion récente des maladies du motoneurone et aucune causalité vaccinale n’est établie. La confusion entre incidence, prévalence et chronologie explique comment une affirmation non étayée prend les habits d’une certitude scientifique.",
-    "date": "2026-12-26T13:24:16+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "def7a5f37161d3d0",
-    "title": "Soundwalk Collective et Patti Smith : l’océan, ce grand correspondant sans adresse",
-    "link": "https://unidivers.fr/soundwalk-collective-patti-smith-correspondences-iii/",
-    "summary": "Le 8 janvier 2027, Bella Union publiera Correspondences Vol. 3, deux compositions où les sons recueillis par Soundwalk Collective rencontrent la poésie de Patti Smith. Entre appels sous-marins, prospections pétrolières et dégel sibérien, ce troisième volet explore les conditions mêmes de l’écoute : comment entendre un monde dont nous troublons les conversations ?",
-    "date": "2026-12-26T13:24:15+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "10c9a7a7ea8ee7ec",
-    "title": "Arandel, Cosmogonies du Silence : faire un monde avec ce qui demeure",
-    "link": "https://unidivers.fr/arandel-cosmogonies-du-silence/",
-    "summary": "Dix ans de composition, des instruments anciens et des machines, quatre voix invitées : le sixième album d’Arandel, attendu le 22 janvier 2027 chez InFiné, fait du deuil une matière musicale. Un disque à découvrir au croisement du baroque, des expériences radiophoniques et des mémoires de la danse.",
-    "date": "2026-12-26T13:24:15+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "a94831abf6a84bcd",
-    "title": "A Hawk and a Hacksaw : Volume 8, les mélodies n’ont pas de passeport",
-    "link": "https://unidivers.fr/a-hawk-and-a-hacksaw-volume-8/",
-    "summary": "Après Forest Bathing, le duo américain Jeremy Barnes et Heather Trost revient le 5 février 2027 avec huit morceaux nourris des traditions balkaniques et anatoliennes. De la cornemuse transposée au violon jusqu’à une réponse à la pop libanaise de 1978, Volume 8 invite à penser la musique comme une histoire de voisinages.",
-    "date": "2026-12-26T13:24:14+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "e35fab6b3d9e7999",
-    "title": "LoneLady : Hinterland Home Recordings, un disque entier dans une chambre",
-    "link": "https://unidivers.fr/lonelady-hinterland-home-recordings/",
-    "summary": "Le 29 janvier 2027, Warp publie Hinterland Home Recordings, neuf versions domestiques des morceaux de l’album de 2015. De la cassette multipiste à l’ordinateur, Julie Campbell a construit seule l’architecture de son disque. Une leçon d’indépendance musicale, à l’échelle de quelques mètres carrés.",
-    "date": "2026-12-26T13:24:13+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "a00aeed260369599",
-    "title": "H-Burns, Desert Days : l’Amérique de l’autre côté du rêve",
-    "link": "https://unidivers.fr/h-burns-desert-days-imaginaire-americain/",
-    "summary": "Avec Desert Days, attendu le 15 janvier 2027, H-Burns réexamine vingt ans de fascination pour l’Amérique. Portrait d’un songwriter entre cinéma, littérature et travail collectif.",
-    "date": "2026-12-26T13:24:12+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "5ae629e88a58c75f",
-    "title": "Caoilfhionn Rose, Draw Out Your World : dessiner un monde à plusieurs",
-    "link": "https://unidivers.fr/caoilfhionn-rose-draw-out-your-world/",
-    "summary": "Dans Draw Out Your World, attendu le 5 février 2027, Caoilfhionn Rose explore la maternité, les temporalités de la création et la force du collectif.",
-    "date": "2026-12-26T13:24:12+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "948b2b3622d58764",
-    "title": "The Road of Dust and Sorrow : quand survivre, c’est prendre soin",
-    "link": "https://unidivers.fr/road-dust-sorrow-cozy-horror/",
-    "summary": "Attendu le 19 février 2027, The Road of Dust and Sorrow conjugue l’héritage du survival horror des années 1990 et la tendresse d’un récit mère-fille. Un jeu indépendant ukrainien qui invite à repenser le sens de la survie.",
-    "date": "2026-12-26T13:24:11+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "d9434a8e6d1cdc37",
-    "title": "Smokey Mike, ou l’art de survivre à cinq minutes de stand-up",
-    "link": "https://unidivers.fr/smokey-mike-stand-up-jeu/",
-    "summary": "Dans le Buenos Aires des années 2010, Paco rêve de faire rire. Avec Smokey Mike, le comédien argentin Nacho Arana transforme l’écriture des blagues, les silences et la confiance en soi en mécanique de jeu. Démo disponible, sortie annoncée le 9 février 2027.",
-    "date": "2026-12-26T13:24:11+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "13084f5ab958f7f7",
-    "title": "Seme, le jeu de cartes où l’on fait les affaires de ses voisins",
-    "link": "https://unidivers.fr/seme-cartes-interdependance/",
-    "summary": "Attendu en janvier 2027, Seme transforme le voisinage en ressource stratégique : deux zones partagées, des points immédiats et des intérêts parfois convergents.",
-    "date": "2026-12-26T13:24:10+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "bc0104236fe77298",
-    "title": "Lelu : la liberté est une affaire de rouages",
-    "link": "https://unidivers.fr/lelu-jouet-mecanique-metroidvania/",
-    "summary": "Dans une usine de jouets en noir et blanc, une petite mécanique décide de vivre pour son propre compte. Attendu le 21 janvier 2027, le jeu de Jamie Rowan transforme l’apprentissage des gestes en conquête de liberté, avec une esthétique rétro qui ne doit rien au hasard.",
-    "date": "2026-12-26T13:24:10+00:00",
-    "source": "UniDivers",
-    "category": "culture"
   },
   {
     "id": "ce906c0d9ea1601e",
@@ -2061,318 +2421,12 @@
     "category": "independants"
   },
   {
-    "id": "1aec5fcc271b3341",
-    "title": "Montréal. Bota Bota, l’art de donner une seconde vie à l’architecture flottante",
-    "link": "https://unidivers.fr/montreal-bota-bota-pavillon-flottant/",
-    "summary": "Au Vieux-Port de Montréal, le nouveau Pavillon du spa Bota Bota transforme une structure flottante récupérée à Sainte-Flavie. L’architecture de Sid Lee renoue avec le fleuve, les jardins et la ville.",
-    "date": "2026-12-24T16:45:28+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "46879be9bc79004f",
-    "title": "Paris. K-Zone, la Corée à hauteur d’objet",
-    "link": "https://unidivers.fr/paris-k-zone-culture-coreenne-quotidien/",
-    "summary": "Au Centre culturel coréen, un nouvel espace gratuit conjugue esthétique de cour, arts de la table et invention graphique. L’occasion de découvrir, derrière le succès planétaire de la K-culture, ce que les usages les plus ordinaires doivent à une longue histoire.",
-    "date": "2026-12-24T16:45:28+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "c6e40dafd97bf3e8",
-    "title": "Danemark. Du lait fermenté dans les tombes néolithiques ? La mémoire des poteries",
-    "link": "https://unidivers.fr/danemark-lait-fermente-tombes-neolithiques/",
-    "summary": "Des poteries vieilles de cinq millénaires, une expérience de fermentation et une énigme funéraire : dans l’ouest du Seeland danois, les traces laissées sur la terre cuite éclairent la place des aliments transformés dans les rites du Néolithique.",
-    "date": "2026-12-24T16:45:27+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "989b000515300677",
-    "title": "Bolsena. Les lampes et les autels d’un sanctuaire étrusque recomposent l’histoire",
-    "link": "https://unidivers.fr/bolsena-pozzarello-sanctuaire-etrusque/",
-    "summary": "Au bord du lac de Bolsena, dans le Latium, la fouille de Pozzarello révèle en décembre 2026 plusieurs générations d’édifices sacrés, des autels encore associés à leurs offrandes et quantité de lampes à huile. Une découverte qui éclaire autant la vie religieuse étrusque que les origines de l’antique Volsinii.",
-    "date": "2026-12-24T16:45:27+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "c8a88c3cff503db9",
-    "title": "Slovénie. À Knežak, 65 lettres de bronze rendent la parole à l’âge du Fer",
-    "link": "https://unidivers.fr/slovenie-knezak-inscription-venete/",
-    "summary": "Présenté au Musée national de Slovénie depuis le 16 décembre 2026, un manchon de bronze gravé en langue vénète livre un témoignage exceptionnel sur les communautés préromaines de l’arrière-pays adriatique : une probable offrande aux défunts, trois noms et la trace d’une assemblée.",
-    "date": "2026-12-24T16:45:27+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "7c793232ed3222ba",
-    "title": "Paris. À Guimet, Sanxingdui et Jinsha donnent un autre visage à la Chine ancienne",
-    "link": "https://unidivers.fr/paris-guimet-sanxingdui-jinsha-bronzes/",
-    "summary": "Du 23 décembre 2026 au 1er mars 2027, le musée Guimet expose les trésors du Sichuan antique. Masques d’or, bronzes aux regards prodigieux, fouilles récentes : Sanxingdui et Jinsha révèlent une Chine de l’âge du Bronze aux multiples foyers de création.",
-    "date": "2026-12-24T16:45:26+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "25f37cb6023d7592",
-    "title": "Saint-Jacques-de-la-Lande. Paracétamol, quand le cirque donne corps à la douleur",
-    "link": "https://unidivers.fr/saint-jacques-paracetamol-cirque-douleur/",
-    "summary": "Au Milieu, le 14 janvier 2027, Sandrine Juglair et Marcos Caramés-Blanco ouvrent au public le chantier de Paracétamol, une création circassienne qui explore la douleur chronique, à la lisière du témoignage, de l’acrobatie et du burlesque.",
-    "date": "2026-12-24T16:45:25+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "6b886c481a38bd0c",
-    "title": "Sinaï. À Tell el-Ghaba, les poteries racontent la vie quotidienne d’une frontière antique",
-    "link": "https://unidivers.fr/sinai-tell-el-ghaba-poteries-frontiere/",
-    "summary": "Plus de 2 600 ans après leur abandon, des récipients en terre cuite ont été retrouvés à leur emplacement d’origine dans le nord du Sinaï. Les fouilles de Tell el-Ghaba, reprises à l’automne 2026, éclairent le quotidien d’un établissement égyptien ouvert sur le Levant.",
-    "date": "2026-12-24T16:45:25+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "9c5411cd5d1f0c50",
-    "title": "Rennes. Avant le premier clap, les artisans invisibles des décors de cinéma",
-    "link": "https://unidivers.fr/rennes-cinema-metiers-reperage/",
-    "summary": "Une visite des cours et des édifices du centre historique destinée aux professionnels du cinéma révèle une ville bien différente de celle des cartes postales. Du repérage aux autorisations, de la régie à la métamorphose des rues, le tournage commence longtemps avant que la caméra ne tourne.",
-    "date": "2026-12-24T16:45:24+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "a06422187a9c48c2",
-    "title": "Rennes. Blasslila, la pop qui prend la joie au sérieux",
-    "link": "https://unidivers.fr/rennes-blasslila-pop-danse/",
-    "summary": "Des bars bretons au Liberté, Martin Lalanne, alias Blasslila, a franchi un cap aux Trans Musicales 2026. Ses chansons électroniques en français et ses prochaines dates rennaises éclairent la vitalité d’une scène pop qui cultive l’art de danser sans se prendre trop au sérieux.",
-    "date": "2026-12-24T16:45:23+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "045da36f50f6fa8e",
-    "title": "Rennes Ille-et-Vilaine. Alcool à emporter et feux d’artifice, quelles restrictions pour les fêtes ?",
-    "link": "https://unidivers.fr/ille-et-vilaine-reveillon-2026-alcool-artifices-rennes/",
-    "summary": "Le 31 décembre, la vente d’alcool à emporter s’arrêtera à 18 h en Ille-et-Vilaine. Les restrictions sur les artifices s’appliquent déjà et dureront jusqu’au 4 janvier inclus.",
-    "date": "2026-12-24T14:36:35+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "1f144be1a1e8a9b1",
-    "title": "Rennes. Psychiatrie personnalisée : prédire un risque, est-ce mieux soigner une personne ?",
-    "link": "https://unidivers.fr/rennes-psychiatrie-personnalisee-prediction/",
-    "summary": "À Rennes, le CH Guillaume Régnier invite la psychiatrie de précision à dialoguer avec les sciences humaines et sociales. Des modèles prédictifs à l’expérience du rétablissement, analyse sur la distance qui sépare une probabilité statistique d’un progrès dans le soin.",
-    "date": "2026-12-24T13:19:41+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "11e3cdf15ca252e7",
-    "title": "Autonomie numérique des collectivités : combien coûte la liberté de changer de logiciel ?",
-    "link": "https://unidivers.fr/numerique-en-communs-cout-autonomie-collectivites/",
-    "summary": "À l’approche de Numérique en Commun[s] à Rennes, les expériences de Boé, Échirolles et Nantes éclairent ce que coûte réellement l’autonomie numérique des collectivités : bien davantage qu’une affaire de licences.",
-    "date": "2026-12-24T13:19:40+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "0294a026114f3656",
-    "title": "Chantepie. Baumerire, du livre offert aux CP à la fabrique du merveilleux",
-    "link": "https://unidivers.fr/chantepie-baumerire-album-planches-mediations/",
-    "summary": "Offert aux enfants de CP de Chantepie en septembre 2026, l’album La Ballade magique de Baumerire les invite à découvrir, à partir du 12 janvier 2027, les coulisses de la création littéraire à L’Esperluette.",
-    "date": "2026-12-24T13:19:40+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "df1dbe431d70c19d",
-    "title": "Sibiril. Après les contrefaçons de Kérouzéré, à quoi reconnaît-on une œuvre authentique ?",
-    "link": "https://unidivers.fr/sibiril-kerouzere-authentifier-exposition/",
-    "summary": "L’enquête belge sur les œuvres présentées au château de Kérouzéré met en lumière une fragilité des expositions itinérantes : la confiance accordée aux prêteurs. De la céramique de Picasso à l’expertise scientifique, comment établir l’authenticité d’une œuvre avant de la montrer au public ?",
-    "date": "2026-12-24T13:19:39+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "d78d20856aefab1d",
-    "title": "Vannes et Rennes. Une intelligence artificielle à l’épreuve du plan local d’urbanisme",
-    "link": "https://unidivers.fr/vannes-rennes-ia-plu-regles-urbanisme/",
-    "summary": "Une recherche menée à Vannes avec Rennes Métropole explore la traduction des règles d’urbanisme en connaissances exploitables par une machine. Une avancée qui éclaire autant les possibilités de l’intelligence artificielle que les subtilités de la décision publique.",
-    "date": "2026-12-24T13:19:38+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "72d5e8b318aa3949",
-    "title": "Osaka. Chez Mame Kurogouchi, la mode prend le parfum de l’hiver",
-    "link": "https://unidivers.fr/osaka-mame-kurogouchi-lichen-encens/",
-    "summary": "La créatrice japonaise Maiko Kurogouchi a inauguré le 23 décembre 2026 sa première boutique en propre dans le Kansai. Avec le designer Teruhiro Yanagihara et l’artiste olfactif Kan Izumi, elle y prolonge son travail sur le vêtement jusque dans les matières d’un intérieur et la fumée d’un encens.",
-    "date": "2026-12-24T13:19:37+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "01ef391a3a0a89b9",
-    "title": "Caudan. La Fonderie de Bretagne en 166 lots, ou l’usine désassemblée",
-    "link": "https://unidivers.fr/caudan-fonderie-bretagne-vente-machines/",
-    "summary": "Après la liquidation judiciaire de la Fonderie de Bretagne, à Caudan, ses équipements doivent être vendus aux enchères le 13 janvier 2027. Des fours de 25 tonnes aux casiers des vestiaires, le catalogue raconte soixante ans d’histoire industrielle. Il permet aussi de mesurer ce qui risque de se perdre lorsqu’une usine cesse d’être un ensemble de machines, de métiers et de relations humaines.",
-    "date": "2026-12-24T13:19:37+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "ed03cc11cbc965e6",
-    "title": "Japon. Goyemon fait sortir les waraji de Kochikame du manga",
-    "link": "https://unidivers.fr/japon-goyemon-waraji-kochikame/",
-    "summary": "Pour les 50 ans de Kochikame, Goyemon transforme l’invention de papier de Ryō-san en sandales japonaises contemporaines : corde de nylon, semelle transparente et mémoire du waraji.",
-    "date": "2026-12-24T13:19:36+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "ab3febaf1a6fe520",
-    "title": "Japon. ORIBA Sakura, l’art de plier sa glacière",
-    "link": "https://unidivers.fr/japon-oriba-sakura-glaciere-furoshiki/",
-    "summary": "Deux sacs isothermes repliables de 10 et 20 litres, un carré textile qui se ferme sans nœud : la collection japonaise ORIBA Sakura conjugue origami et furoshiki. En pleine campagne internationale de financement participatif, elle invite à regarder le design par son envers : la place qu’occupe un objet quand il ne sert plus.",
-    "date": "2026-12-24T13:19:36+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "93e623fc1f35b83a",
-    "title": "Lorient. Les animaux de Victor Hugo : quinze mille occurrences pour relire une œuvre",
-    "link": "https://unidivers.fr/lorient-victor-hugo-animaux-zoopoetique/",
-    "summary": "À l’Université Bretagne Sud, Morgan Guyvarc’h a dressé l’inventaire du bestiaire hugolien. Du crapaud à la pieuvre, une recherche en zoopoétique éclaire les rapports entre l’humanisme de l’écrivain, sa métaphysique et la vie des bêtes.",
-    "date": "2026-12-24T12:20:14+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "860feeb60eda1eff",
-    "title": "Rennes. Réveillons solidaires : la fraternité après minuit",
-    "link": "https://unidivers.fr/rennes-reveillons-solidaires-isolement/",
-    "summary": "À Rennes, le Secours populaire prépare un réveillon pour 60 personnes isolées. Entourage, de son côté, invite les habitants à écrire des cartes de vœux et à rejoindre des activités tout au long de l’année. Derrière la fête, un enjeu de société : retisser les liens du quotidien.",
-    "date": "2026-12-24T11:42:31+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "021a4dcb14a1ba75",
-    "title": "Paimpol. À Beauport, la lumière se fait marée et les pierres prennent vie",
-    "link": "https://unidivers.fr/paimpol-beauport-programmation-hivernale/",
-    "summary": "Jusqu’au 3 janvier 2027, Noël à l’abbaye de Beauport mêle paysages lumineux, créations de carton, silhouettes numériques et gestes artisanaux. Six propositions revisitent les espaces du monument et son environnement littoral.",
-    "date": "2026-12-24T11:42:31+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "a8e069c93c075041",
-    "title": "La Grigonnais. Avec le Cabaret Perdu, le village gagne une salle de spectacle sous toile",
-    "link": "https://unidivers.fr/cabaret-perdu-la-grigonnais/",
-    "summary": "Du 28 décembre au 10 janvier, le Cabaret Perdu installe son chapiteau chauffé au cœur de La Grigonnais : cirque, théâtre, concerts, karaoké et un réveillon singulier.",
-    "date": "2026-12-24T11:42:31+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "0d5e172098b34436",
-    "title": "Un Monde entre nous : les deux mémoires d’une amitié",
-    "link": "https://unidivers.fr/kohei-kadowaki-un-monde-entre-nous/",
-    "summary": "Dans son premier long métrage, le Japonais Kohei Kadowaki confie à l’animation le soin de raconter une amitié blessée par le temps. En salles le 30 décembre, une coproduction franco-japonaise qui interroge la mémoire, l’appartenance et les petits gestes de l’enfance.",
-    "date": "2026-12-24T11:42:30+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "8ec2656da187e442",
-    "title": "Brest. Un BUT Carrières sociales pour apprendre à organiser l’aide et le soin",
-    "link": "https://unidivers.fr/brest-iut-but-carrieres-sociales/",
-    "summary": "En septembre 2027, l’IUT de Brest-Morlaix ouvrira sur le campus du Bouguen un BUT Carrières sociales, doté de 28 places. Il formera des responsables de proximité capables d’articuler gestion des établissements, encadrement des équipes et accompagnement des personnes.",
-    "date": "2026-12-24T11:42:29+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "3ec1c0f89cb25601",
-    "title": "Rennes. Perfection, le poème parfait s’écrit à plusieurs mains",
-    "link": "https://unidivers.fr/rennes-perfection-poesie-improvisee/",
-    "summary": "Le 11 janvier 2027 à La Reine de Cœur, Aline, La Rathure et Neimad imaginent un poème à partir des propositions du public. Une soirée où la réécriture devient spectacle.",
-    "date": "2026-12-24T11:42:29+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "7181b62c6ee7f615",
-    "title": "Gap. Dans le miroir des Écrins, la montagne change de visage",
-    "link": "https://unidivers.fr/gap-photographie-paysages-ecrins/",
-    "summary": "Du 4 au 29 janvier 2027, une exposition du Parc national des Écrins retrace deux siècles de regards sur la montagne, des peintres et des photographes pionniers à l’observation des glaciers.",
-    "date": "2026-12-24T11:42:29+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "32021318e525e242",
-    "title": "Jeunes salariés : l’autonomie ne figure pas toujours dans le contrat",
-    "link": "https://unidivers.fr/jeunes-salaries-conditions-travail/",
-    "summary": "Entrer dans la vie active, c’est aussi découvrir une place dans la hiérarchie du travail. Une étude de Maëlezig Bigi et Louis-Alexandre Erb, publiée le 17 décembre 2026, révèle le déficit d’autonomie, les perspectives incertaines et les contraintes physiques auxquels les moins de 30 ans sont davantage confrontés.",
-    "date": "2026-12-24T11:42:28+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "da41f342e8335663",
-    "title": "Algérie. Les réservoirs du Chéliff, des refuges pour le vivant quand les oueds s’assèchent ?",
-    "link": "https://unidivers.fr/farah-khodja-reservoirs-biodiversite/",
-    "summary": "Les travaux de Farah Khodja à l’Université de Rennes éclairent le rôle potentiel des retenues algériennes dans la survie de la biodiversité aquatique et les limites des seuls indicateurs physico-chimiques.",
-    "date": "2026-12-24T11:42:28+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "01224bb3b5eebff7",
-    "title": "La Fronde en BD. Quand les femmes prirent les commandes de l’actualité",
-    "link": "https://unidivers.fr/la-fronde-sophie-tardy-joubert-manon-textoris/",
-    "summary": "Sophie Tardy-Joubert et Manon Textoris font revivre Marguerite Durand et La Fronde, quotidien féministe d’information créé en 1897. Avant-première historique de l’album annoncé en janvier 2027.",
-    "date": "2026-12-24T11:42:27+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "ca6683c21a9b1b3f",
-    "title": "Wake up, now ! Quand une bande dessinée en défend une autre",
-    "link": "https://unidivers.fr/wake-up-now-jarrett-dapier-aj-dungo/",
-    "summary": "En janvier 2027, Casterman publiera le roman graphique de Jarrett Dapier et AJ Dungo, inspiré de la mobilisation de lycéens de Chicago contre le retrait de Persépolis en 2013. Une avant-première documentée sur la liberté de lire, l’apprentissage de la démocratie et la force du récit dessiné.",
-    "date": "2026-12-24T11:42:26+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
-    "id": "1202c202fe1b1c23",
-    "title": "Anne-Isabelle Tollet et le marathon de Pyongyang. Le grand reportage à l’épreuve du réel",
-    "link": "https://unidivers.fr/anne-isabelle-tollet-marathon-pyongyang-reportage/",
-    "summary": "Que garantit un éditeur lorsqu’il publie un récit d’immersion ? Le marathon que raconte Anne-Isabelle Tollet en Corée du Nord met à l’épreuve une promesse faite au lecteur.",
-    "date": "2026-12-24T10:46:03+00:00",
-    "source": "UniDivers",
-    "category": "culture"
-  },
-  {
     "id": "0e92215ea96b072d",
     "title": "Un beau livre sur les chapelles bretonnes",
     "link": "https://armen.bzh/2026/12/24/chapelle-eglise-chretien-foi-statuaire-patrimoine-bretagne-livre-legende/",
     "summary": "En cette fin d’année, François de Beaulieu et Hervé Ronné sortent un très bel ouvrage sur les chapelles de Bretagne. Cet article Un beau livre sur les chapelles bretonnes est apparu en premier sur ArMen - La Bretagne culture société .",
     "date": "2026-12-24T09:34:49+00:00",
     "source": "ArMen",
-    "category": "culture"
-  },
-  {
-    "id": "46cf5edf5713cce2",
-    "title": "Léna Mazilu sait comment dessiner un oiseau qu’on reconnaîtra à l’oreille",
-    "link": "https://unidivers.fr/lena-mazilu-ecoute-les-oiseaux-birdie-memory-becherel/",
-    "summary": "Invitée à Bécherel, l’illustratrice Léna Mazilu raconte comment quelques fleurs font chanter un merle sur le papier et comment des enfants reconnaissent ensuite le pic vert à l’oreille.",
-    "date": "2026-12-24T07:21:00+00:00",
-    "source": "UniDivers",
     "category": "culture"
   },
   {
@@ -2446,15 +2500,6 @@
     "date": "2026-12-23T11:00:07+00:00",
     "source": "ICI Breizh Izel",
     "category": "radio-tv"
-  },
-  {
-    "id": "9f44995f300cff7e",
-    "title": "Mort de Clint Eastwood, l’homme qui avait appris à filmer les larmes des hommes",
-    "link": "https://unidivers.fr/mort-clint-eastwood/",
-    "summary": "Clint Eastwood est mort à 96 ans. Du poncho de Sergio Leone à la main de Meryl Streep sur une portière, Rocky Brokenbrain revient sur presque soixante-dix ans de cinéma.",
-    "date": "2026-12-23T10:56:56+00:00",
-    "source": "UniDivers",
-    "category": "culture"
   },
   {
     "id": "26a7111c3cf3fb1d",
@@ -3996,6 +4041,15 @@
     "category": "culture"
   },
   {
+    "id": "2048d94d61a7c672",
+    "title": "Jeu à la recherche des mots magiques Molsheim",
+    "link": "https://unidivers.fr/event/jeu-a-la-recherche-des-mots-magiques-molsheim-bas-rhin-2026-01-05/",
+    "summary": "Jeu à la recherche des mots magiques 19 Place de l'Hôtel de ville Molsheim Bas-Rhin 2026-01-05 09:00:00 2026-01-05",
+    "date": "2026-10-17T09:57:26+00:00",
+    "source": "UniDivers – Agenda",
+    "category": "culture"
+  },
+  {
     "id": "ae598a7a671a28af",
     "title": "Marché local de Sainte-Marie-aux-Mines Sainte-Marie-aux-Mines",
     "link": "https://unidivers.fr/event/marche-local-de-sainte-marie-aux-mines-sainte-marie-aux-mines-haut-rhin-2025-12-31/",
@@ -4005,29 +4059,11 @@
     "category": "culture"
   },
   {
-    "id": "e7fdf5b657c552fa",
-    "title": "Marché Traditionnel de Marciac Place de l’Hôtel de ville Marciac",
-    "link": "https://unidivers.fr/event/marche-traditionnel-de-marciac-marciac-gers-2025-12-31/",
-    "summary": "Marché Traditionnel de Marciac Place de l'Hôtel de ville MARCIAC Marciac Gers 2025-12-31 08:00:00 2025-12-31 08:00",
-    "date": "2026-10-17T09:46:38+00:00",
-    "source": "UniDivers – Agenda",
-    "category": "culture"
-  },
-  {
     "id": "43c1a05c13c1d306",
     "title": "Marché Traditionnel de Rabastens-de-Bigorre Sous la Halle Rabastens-de-Bigorre",
     "link": "https://unidivers.fr/event/marche-traditionnel-de-rabastens-de-bigorre-rabastens-de-bigorre-hautes-pyrenees-2025-12-31/",
     "summary": "Marché Traditionnel de Rabastens-de-Bigorre Sous la Halle RABASTENS-DE-BIGORRE Rabastens-de-Bigorre Hautes-Pyrénées 2025-12-31 08:00:00 2025-12-31 08:00",
     "date": "2026-10-17T09:46:33+00:00",
-    "source": "UniDivers – Agenda",
-    "category": "culture"
-  },
-  {
-    "id": "e7ed88d9486d60ce",
-    "title": "Marché Traditionnel d’Aignan Place du Colonel Parisot Aignan",
-    "link": "https://unidivers.fr/event/marche-traditionnel-daignan-aignan-gers-2025-12-31/",
-    "summary": "Marché Traditionnel d'Aignan Place du Colonel Parisot AIGNAN Aignan Gers 2025-12-31 08:00:00 2025-12-31 08:00",
-    "date": "2026-10-17T09:46:30+00:00",
     "source": "UniDivers – Agenda",
     "category": "culture"
   },
@@ -4937,6 +4973,15 @@
     "link": "https://unidivers.fr/event/saison-culturelle-de-la-bibliotheque-historique-de-la-ville-de-paris-bibliotheque-historique-de-la-ville-de-paris-paris-paris-2026-01-01t0100000100/",
     "summary": "Saison culturelle de la Bibliothèque historique de la Ville de Paris Bibliothèque Historique de la Ville de Paris Paris La Bibliothèque historique de la Ville de Paris propose une offre culturelle riche en lien avec ses collections : histoire de Paris et l'Ile-de-France, le théâtre et la vie culturelle et littéraire parisienne.",
     "date": "2026-06-17T07:31:39+00:00",
+    "source": "UniDivers – Agenda",
+    "category": "culture"
+  },
+  {
+    "id": "2ca182ce0d19cd16",
+    "title": "Découvrez les activités des clubs seniors dans le 8e arrondissement de Paris Club seniors Beaucour Paris",
+    "link": "https://unidivers.fr/event/decouvrez-les-activites-des-clubs-seniors-dans-le-8e-arrondissement-de-paris-club-seniors-beaucour-paris-paris-2025-01-01t0100000100/",
+    "summary": "Découvrez les activités des clubs séniors dans le 8e arrondissement de Paris Club seniors Beaucour Paris Les clubs séniors dans le 8ᵉ arrondissement vous accueillent gratuitement pour participer à une grande variété d’activités adaptées à vos envies et à vos besoins. Ces espaces chaleureux sont ouverts aux Parisiens âgés de 55 ans et plus, qu’ils soient retraités, préretraités ou adultes en situation de handicap.",
+    "date": "2026-06-17T07:31:34+00:00",
     "source": "UniDivers – Agenda",
     "category": "culture"
   },
